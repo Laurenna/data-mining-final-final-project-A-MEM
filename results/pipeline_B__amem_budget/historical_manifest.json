@@ -1,0 +1,80 @@
+{
+  "configuration": {
+    "model": "deepseek-flash",
+    "thinking": "disabled",
+    "seed": 42,
+    "retrieval_k": 10,
+    "bm25_k1": 1.2,
+    "bm25_b": 0.75,
+    "rrf_c": 60,
+    "context_budget_bytes": 24000,
+    "temperature": 0.7,
+    "temperature_c5": 0.5,
+    "max_output_tokens": 1500,
+    "query": "One shared original A-Mem keyword-generation request per question, used by both retrieval channels and both variants",
+    "link_expansion": "Original local implementation: seed followed by up to k+1 valid integer neighbors; duplicates retained in both variants",
+    "packing": "Same greedy whole-note byte cap after expansion; skip notes that do not fit",
+    "variants": [
+      "amem_budget",
+      "amem_bm25_rrf_budget"
+    ],
+    "scope": "Frozen after exploratory 200 and development90 results, before final90 answering; unseen questions in seen conversations",
+    "upstream_sha256": {
+      "test_advanced.py": "e6c7bc249f5f57aba4c62fe3b96dfa95fb77e1540008726f937fc1c136aedcee",
+      "memory_layer.py": "dd8f871da00a57a2218de63ba9792336dd5bf040ec4502beaea22739bd865d3c"
+    },
+    "variant": "amem_budget"
+  },
+  "fingerprint": "f75da345b2ea7757c3549c7293052463e6cc495ae2526cab0283ffb5b747de89",
+  "protocol": {
+    "configuration": {
+      "model": "deepseek-flash",
+      "thinking": "disabled",
+      "seed": 42,
+      "retrieval_k": 10,
+      "bm25_k1": 1.2,
+      "bm25_b": 0.75,
+      "rrf_c": 60,
+      "context_budget_bytes": 24000,
+      "temperature": 0.7,
+      "temperature_c5": 0.5,
+      "max_output_tokens": 1500,
+      "query": "One shared original A-Mem keyword-generation request per question, used by both retrieval channels and both variants",
+      "link_expansion": "Original local implementation: seed followed by up to k+1 valid integer neighbors; duplicates retained in both variants",
+      "packing": "Same greedy whole-note byte cap after expansion; skip notes that do not fit",
+      "variants": [
+        "amem_budget",
+        "amem_bm25_rrf_budget"
+      ],
+      "scope": "Frozen after exploratory 200 and development90 results, before final90 answering; unseen questions in seen conversations",
+      "upstream_sha256": {
+        "test_advanced.py": "e6c7bc249f5f57aba4c62fe3b96dfa95fb77e1540008726f937fc1c136aedcee",
+        "memory_layer.py": "dd8f871da00a57a2218de63ba9792336dd5bf040ec4502beaea22739bd865d3c"
+      }
+    },
+    "selection_sha256": "873f466930f0a5d3fed73282537411b7face8b00dd0a64a3ee03d24a7d07fa51",
+    "checkpoint_sha256": {
+      "1": "1b3dea6130c092cbb6a29beefd3cd815585d006a6702d98307246d46a5c19a5a",
+      "2": "70e2bf416f7fa7e8c3550056a18d131863b46ff2af1ef57deae19b1f0764d327",
+      "3": "c4c68712c5041363971a5f34ba47d87424d1c442016d41839adc17d2f7f5b25a",
+      "4": "dece0de7cc080253882eee5b8a84f17fa5d285cbf8576c27358dcf6b97d472b0",
+      "5": "fadc041f7b26e5c13794824d96c70811deb84b3ff0efb48342e168aad5924a09",
+      "6": "afcd7cac3460919d1476b8cea537c6fb9ee23fb98fbcb382f3d8c709d8e2d968",
+      "7": "31fe2998d2008ae7f31e24def4a6b4c3122dad9125c87ae3de46b710cfe485e1",
+      "8": "84a13107677d84b375adbdf01775b89cc3388f2780461e91d0c4d34eb62ad280",
+      "9": "c85ecb92e888fc6003473cc1d154f332c675fcc9194aa99763984da2b14a5792"
+    },
+    "code_sha256": {
+      "summarize_results.py": "936baa3284ad9f9e058388f380db8ee4f57223d64c58ac125071acb19d2bff7c",
+      "prepare_variants.py": "b199e3d52ed09d6e9c69a64af091568935e74ab12bb492cbeacb4a306ccb8fcf",
+      "prompts.py": "90eb80c101c8e4fe4aa3b97b9618409c3b3e1ddd46231cdd721c582182a07f43",
+      "run_full_history.py": "171d5b0626012e9566fc871073a5591496225dda2149524e3b655bcf36734b19",
+      "run_pipeline.py": "dd5875ce36bdb19d91e3c6164fb18dd7d4786db1e4b354f7f23c20f5b98d1415",
+      "audit_evaluation.py": "96616858557223dd6f8d0d8aaa5ea100324ca5191ac17b218b882279f5bda894",
+      "deepseek_adapter.py": "7de72d12fc9b0380d507e03911960c1af3ee29def5ec8bdd206dbf44a7135089",
+      "test_pipeline.py": "cda3181c633ae970343ff8469a23d1c68cb3027824245bf82ab390f6cd02e109",
+      "prepare_hybrid.py": "3c9405d60e85c1ae485208a8e9e180df7a9678e88fa4ba7e6ce036bcf91282bb"
+    }
+  },
+  "questions": 90
+}

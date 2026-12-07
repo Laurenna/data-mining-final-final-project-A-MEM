@@ -1,0 +1,82 @@
+{
+  "pairing_verified": true,
+  "results": [
+    {
+      "model": "flash",
+      "method": "full_history",
+      "questions": 90,
+      "f1": 0.5394827013156084,
+      "bleu1": 0.4748664088503917,
+      "answer_prompt_tokens_including_retries": 1874621,
+      "calls": 90
+    },
+    {
+      "model": "flash",
+      "method": "amem_budget",
+      "questions": 90,
+      "f1": 0.3934250942012193,
+      "bleu1": 0.34664607500670647,
+      "answer_prompt_tokens_including_retries": 500025,
+      "calls": 90
+    },
+    {
+      "model": "flash",
+      "method": "amem_bm25_rrf_budget",
+      "questions": 90,
+      "f1": 0.47870883754475085,
+      "bleu1": 0.42399485371246043,
+      "answer_prompt_tokens_including_retries": 501705,
+      "calls": 90
+    },
+    {
+      "model": "flash",
+      "method": "amem_bm25_rrf_compact",
+      "questions": 90,
+      "f1": 0.5115780202873127,
+      "bleu1": 0.4542397261023119,
+      "answer_prompt_tokens_including_retries": 424583,
+      "calls": 90
+    },
+    {
+      "model": "pro",
+      "method": "full_history",
+      "questions": 90,
+      "f1": 0.6561734014354724,
+      "bleu1": 0.6077819836017574,
+      "answer_prompt_tokens_including_retries": 1874351,
+      "calls": 90
+    },
+    {
+      "model": "pro",
+      "method": "amem_budget",
+      "questions": 90,
+      "f1": 0.44347792837917877,
+      "bleu1": 0.38204222137292054,
+      "answer_prompt_tokens_including_retries": 499755,
+      "calls": 90
+    },
+    {
+      "model": "pro",
+      "method": "amem_bm25_rrf_budget",
+      "questions": 90,
+      "f1": 0.5525558939497558,
+      "bleu1": 0.49965472563975666,
+      "answer_prompt_tokens_including_retries": 501435,
+      "calls": 90
+    },
+    {
+      "model": "pro",
+      "method": "amem_bm25_rrf_compact",
+      "questions": 90,
+      "f1": 0.5388311895458439,
+      "bleu1": 0.48663346012822317,
+      "answer_prompt_tokens_including_retries": 424313,
+      "calls": 90
+    }
+  ],
+  "limitations": [
+    "Answer-stage input tokens only; exclude memory construction and keyword generation. Not end-to-end cost savings.",
+    "Post-hoc full-history comparator on same fixed90; one stochastic run per arm.",
+    "Pro uses Flash-built memories and queries; answering-only cross-model comparison."
+  ]
+}

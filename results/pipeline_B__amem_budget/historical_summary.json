@@ -1,0 +1,25 @@
+{
+  "status": "completed",
+  "reason": "",
+  "completed_questions": 90,
+  "total_questions": 90,
+  "mean_metrics": {
+    "f1": 0.4344864832484845,
+    "bleu1": 0.4161385355427539
+  },
+  "usage": {
+    "attempts": 90,
+    "successful_calls": 90,
+    "prompt_tokens": 494894,
+    "completion_tokens": 910,
+    "token_usage_missing": 0,
+    "unknown_outcome_attempts": 0,
+    "errors": 0,
+    "attempts_by_phase": {
+      "full_history_qa": 90
+    },
+    "max_calls": 120,
+    "max_output_tokens": 1500,
+    "billing_note": "Token usage from returned responses only; failed/interrupted requests may still incur charges. Check provider billing."
+  }
+}

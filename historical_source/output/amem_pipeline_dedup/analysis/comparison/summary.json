@@ -1,0 +1,393 @@
+{
+  "questions": 200,
+  "pairing_verified": true,
+  "input_sha256": {
+    "hybrid_budget": "3e0eaddbc5c329c6cb75a194101f58a91afc854c44d973f84c931e81cdbdb253",
+    "hybrid_dedup_refill_budget": "5c6b43680e439ec9f1385518fecba8414fc51e5aaf710dde6d80d8213a5ef343"
+  },
+  "script_sha256": "f5c795e3a1fe6c7cc020b750cd0baa5e95518cf884490acda7a6c59c849c887e",
+  "overall": [
+    {
+      "group": "overall",
+      "variant": "hybrid_budget",
+      "questions": 200,
+      "f1": 0.5195505690303152,
+      "delta_f1_vs_hybrid": 0.0,
+      "bleu1": 0.46722053609230374,
+      "delta_bleu1_vs_hybrid": 0.0,
+      "mean_context_bytes": 23742.865,
+      "mean_elapsed_seconds": 1.1883513985632452
+    },
+    {
+      "group": "overall",
+      "variant": "hybrid_dedup_refill_budget",
+      "questions": 200,
+      "f1": 0.5176744474308714,
+      "delta_f1_vs_hybrid": -0.0018761215994437253,
+      "bleu1": 0.465979209148453,
+      "delta_bleu1_vs_hybrid": -0.0012413269438507624,
+      "mean_context_bytes": 23684.975,
+      "mean_elapsed_seconds": 0.7384501662757248
+    }
+  ],
+  "results": [
+    {
+      "group": "overall",
+      "variant": "hybrid_budget",
+      "questions": 200,
+      "f1": 0.5195505690303152,
+      "delta_f1_vs_hybrid": 0.0,
+      "bleu1": 0.46722053609230374,
+      "delta_bleu1_vs_hybrid": 0.0,
+      "mean_context_bytes": 23742.865,
+      "mean_elapsed_seconds": 1.1883513985632452
+    },
+    {
+      "group": "overall",
+      "variant": "hybrid_dedup_refill_budget",
+      "questions": 200,
+      "f1": 0.5176744474308714,
+      "delta_f1_vs_hybrid": -0.0018761215994437253,
+      "bleu1": 0.465979209148453,
+      "delta_bleu1_vs_hybrid": -0.0012413269438507624,
+      "mean_context_bytes": 23684.975,
+      "mean_elapsed_seconds": 0.7384501662757248
+    },
+    {
+      "group": "category_2",
+      "variant": "hybrid_budget",
+      "questions": 36,
+      "f1": 0.39676527176527177,
+      "delta_f1_vs_hybrid": 0.0,
+      "bleu1": 0.3533095101758172,
+      "delta_bleu1_vs_hybrid": 0.0,
+      "mean_context_bytes": 23773.805555555555,
+      "mean_elapsed_seconds": 0.7312031307762178
+    },
+    {
+      "group": "category_2",
+      "variant": "hybrid_dedup_refill_budget",
+      "questions": 36,
+      "f1": 0.3786452744786078,
+      "delta_f1_vs_hybrid": -0.01811999728666397,
+      "bleu1": 0.30482657958405057,
+      "delta_bleu1_vs_hybrid": -0.048482930591766615,
+      "mean_context_bytes": 23725.166666666668,
+      "mean_elapsed_seconds": 0.7264369224625019
+    },
+    {
+      "group": "conversation_1",
+      "variant": "hybrid_budget",
+      "questions": 20,
+      "f1": 0.5276629356009152,
+      "delta_f1_vs_hybrid": 0.0,
+      "bleu1": 0.44239684513431704,
+      "delta_bleu1_vs_hybrid": 0.0,
+      "mean_context_bytes": 23729.15,
+      "mean_elapsed_seconds": 0.8363470250274986
+    },
+    {
+      "group": "conversation_1",
+      "variant": "hybrid_dedup_refill_budget",
+      "questions": 20,
+      "f1": 0.49656390178449,
+      "delta_f1_vs_hybrid": -0.031099033816425148,
+      "bleu1": 0.3957887123170664,
+      "delta_bleu1_vs_hybrid": -0.046608132817250625,
+      "mean_context_bytes": 23666.1,
+      "mean_elapsed_seconds": 0.7714960104320199
+    },
+    {
+      "group": "category_1",
+      "variant": "hybrid_budget",
+      "questions": 28,
+      "f1": 0.37802324816619665,
+      "delta_f1_vs_hybrid": 0.0,
+      "bleu1": 0.22762609684999974,
+      "delta_bleu1_vs_hybrid": 0.0,
+      "mean_context_bytes": 23775.39285714286,
+      "mean_elapsed_seconds": 0.7318668186282073
+    },
+    {
+      "group": "category_1",
+      "variant": "hybrid_dedup_refill_budget",
+      "questions": 28,
+      "f1": 0.34707361364426736,
+      "delta_f1_vs_hybrid": -0.03094963452192928,
+      "bleu1": 0.2146181734771012,
+      "delta_bleu1_vs_hybrid": -0.01300792337289855,
+      "mean_context_bytes": 23745.14285714286,
+      "mean_elapsed_seconds": 0.7437673020675513
+    },
+    {
+      "group": "category_3",
+      "variant": "hybrid_budget",
+      "questions": 9,
+      "f1": 0.13336261162348118,
+      "delta_f1_vs_hybrid": 0.0,
+      "bleu1": 0.09346973104235741,
+      "delta_bleu1_vs_hybrid": 0.0,
+      "mean_context_bytes": 23723.444444444445,
+      "mean_elapsed_seconds": 0.6221248472833799
+    },
+    {
+      "group": "category_3",
+      "variant": "hybrid_dedup_refill_budget",
+      "questions": 9,
+      "f1": 0.14814814814814814,
+      "delta_f1_vs_hybrid": 0.014785536524666965,
+      "bleu1": 0.08592337482013448,
+      "delta_bleu1_vs_hybrid": -0.007546356222222925,
+      "mean_context_bytes": 23666.11111111111,
+      "mean_elapsed_seconds": 0.7795137731720589
+    },
+    {
+      "group": "category_4",
+      "variant": "hybrid_budget",
+      "questions": 87,
+      "f1": 0.5580045831460372,
+      "delta_f1_vs_hybrid": 0.0,
+      "bleu1": 0.5209794191197795,
+      "delta_bleu1_vs_hybrid": 0.0,
+      "mean_context_bytes": 23729.287356321838,
+      "mean_elapsed_seconds": 0.6617894333963893
+    },
+    {
+      "group": "category_4",
+      "variant": "hybrid_dedup_refill_budget",
+      "questions": 87,
+      "f1": 0.5731313784452463,
+      "delta_f1_vs_hybrid": 0.015126795299209128,
+      "bleu1": 0.5382955260330969,
+      "delta_bleu1_vs_hybrid": 0.01731610691331742,
+      "mean_context_bytes": 23632.2183908046,
+      "mean_elapsed_seconds": 0.7639511614508028
+    },
+    {
+      "group": "category_5",
+      "variant": "hybrid_budget",
+      "questions": 40,
+      "f1": 0.7323812708885797,
+      "delta_f1_vs_hybrid": 0.0,
+      "bleu1": 0.7046249274382325,
+      "delta_bleu1_vs_hybrid": 0.0,
+      "mean_context_bytes": 23726.15,
+      "mean_elapsed_seconds": 3.191997293801978
+    },
+    {
+      "group": "category_5",
+      "variant": "hybrid_dedup_refill_budget",
+      "questions": 40,
+      "f1": 0.7247458791208791,
+      "delta_f1_vs_hybrid": -0.007635391767700672,
+      "bleu1": 0.7151938742261323,
+      "delta_bleu1_vs_hybrid": 0.01056894678789988,
+      "mean_context_bytes": 23725.675,
+      "mean_elapsed_seconds": 0.680836114595877
+    },
+    {
+      "group": "conversation_2",
+      "variant": "hybrid_budget",
+      "questions": 20,
+      "f1": 0.6349137336093857,
+      "delta_f1_vs_hybrid": 0.0,
+      "bleu1": 0.579263032501683,
+      "delta_bleu1_vs_hybrid": 0.0,
+      "mean_context_bytes": 23849.1,
+      "mean_elapsed_seconds": 0.7304674437618814
+    },
+    {
+      "group": "conversation_2",
+      "variant": "hybrid_dedup_refill_budget",
+      "questions": 20,
+      "f1": 0.7197689075630251,
+      "delta_f1_vs_hybrid": 0.0848551739536394,
+      "bleu1": 0.6617206193438407,
+      "delta_bleu1_vs_hybrid": 0.08245758684215776,
+      "mean_context_bytes": 23708.9,
+      "mean_elapsed_seconds": 0.6735771605046466
+    },
+    {
+      "group": "conversation_3",
+      "variant": "hybrid_budget",
+      "questions": 20,
+      "f1": 0.4575220612720613,
+      "delta_f1_vs_hybrid": 0.0,
+      "bleu1": 0.35303288652269826,
+      "delta_bleu1_vs_hybrid": 0.0,
+      "mean_context_bytes": 23700.1,
+      "mean_elapsed_seconds": 0.7414966438431293
+    },
+    {
+      "group": "conversation_3",
+      "variant": "hybrid_dedup_refill_budget",
+      "questions": 20,
+      "f1": 0.5000978188478189,
+      "delta_f1_vs_hybrid": 0.0425757575757576,
+      "bleu1": 0.4077849098952792,
+      "delta_bleu1_vs_hybrid": 0.05475202337258095,
+      "mean_context_bytes": 23709.1,
+      "mean_elapsed_seconds": 0.7268005354562774
+    },
+    {
+      "group": "conversation_4",
+      "variant": "hybrid_budget",
+      "questions": 20,
+      "f1": 0.5350444000444001,
+      "delta_f1_vs_hybrid": 0.0,
+      "bleu1": 0.5273277017149116,
+      "delta_bleu1_vs_hybrid": 0.0,
+      "mean_context_bytes": 23711.75,
+      "mean_elapsed_seconds": 0.6525018686777913
+    },
+    {
+      "group": "conversation_4",
+      "variant": "hybrid_dedup_refill_budget",
+      "questions": 20,
+      "f1": 0.5236417748917749,
+      "delta_f1_vs_hybrid": -0.011402625152625245,
+      "bleu1": 0.5242585973322181,
+      "delta_bleu1_vs_hybrid": -0.003069104382693477,
+      "mean_context_bytes": 23767.15,
+      "mean_elapsed_seconds": 0.7751541770412587
+    },
+    {
+      "group": "conversation_5",
+      "variant": "hybrid_budget",
+      "questions": 20,
+      "f1": 0.419714154667715,
+      "delta_f1_vs_hybrid": 0.0,
+      "bleu1": 0.3444738477455979,
+      "delta_bleu1_vs_hybrid": 0.0,
+      "mean_context_bytes": 23750.2,
+      "mean_elapsed_seconds": 0.6511923000798561
+    },
+    {
+      "group": "conversation_5",
+      "variant": "hybrid_dedup_refill_budget",
+      "questions": 20,
+      "f1": 0.47090852130325817,
+      "delta_f1_vs_hybrid": 0.051194366635543165,
+      "bleu1": 0.42552574325202147,
+      "delta_bleu1_vs_hybrid": 0.08105189550642355,
+      "mean_context_bytes": 23613.55,
+      "mean_elapsed_seconds": 0.6903546978835948
+    },
+    {
+      "group": "conversation_6",
+      "variant": "hybrid_budget",
+      "questions": 20,
+      "f1": 0.5074935587473068,
+      "delta_f1_vs_hybrid": 0.0,
+      "bleu1": 0.4412222003546874,
+      "delta_bleu1_vs_hybrid": 0.0,
+      "mean_context_bytes": 23749.1,
+      "mean_elapsed_seconds": 0.7207685312489047
+    },
+    {
+      "group": "conversation_6",
+      "variant": "hybrid_dedup_refill_budget",
+      "questions": 20,
+      "f1": 0.5738263125763126,
+      "delta_f1_vs_hybrid": 0.06633275382900572,
+      "bleu1": 0.5110011772756392,
+      "delta_bleu1_vs_hybrid": 0.06977897692095181,
+      "mean_context_bytes": 23663.7,
+      "mean_elapsed_seconds": 0.7595995833282359
+    },
+    {
+      "group": "conversation_7",
+      "variant": "hybrid_budget",
+      "questions": 20,
+      "f1": 0.523521333738725,
+      "delta_f1_vs_hybrid": 0.0,
+      "bleu1": 0.49380752340916334,
+      "delta_bleu1_vs_hybrid": 0.0,
+      "mean_context_bytes": 23722.8,
+      "mean_elapsed_seconds": 0.6343046603025868
+    },
+    {
+      "group": "conversation_7",
+      "variant": "hybrid_dedup_refill_budget",
+      "questions": 20,
+      "f1": 0.45372386068038245,
+      "delta_f1_vs_hybrid": -0.06979747305834255,
+      "bleu1": 0.4201813796346093,
+      "delta_bleu1_vs_hybrid": -0.07362614377455406,
+      "mean_context_bytes": 23494.8,
+      "mean_elapsed_seconds": 0.6945925687556155
+    },
+    {
+      "group": "conversation_8",
+      "variant": "hybrid_budget",
+      "questions": 20,
+      "f1": 0.5254589371980677,
+      "delta_f1_vs_hybrid": 0.0,
+      "bleu1": 0.5032798646505507,
+      "delta_bleu1_vs_hybrid": 0.0,
+      "mean_context_bytes": 23763.05,
+      "mean_elapsed_seconds": 5.64694776465185
+    },
+    {
+      "group": "conversation_8",
+      "variant": "hybrid_dedup_refill_budget",
+      "questions": 20,
+      "f1": 0.4144047619047619,
+      "delta_f1_vs_hybrid": -0.1110541752933058,
+      "bleu1": 0.3834528697045681,
+      "delta_bleu1_vs_hybrid": -0.11982699494598265,
+      "mean_context_bytes": 23720.7,
+      "mean_elapsed_seconds": 0.6585581542691216
+    },
+    {
+      "group": "conversation_9",
+      "variant": "hybrid_budget",
+      "questions": 20,
+      "f1": 0.6034963647463647,
+      "delta_f1_vs_hybrid": 0.0,
+      "bleu1": 0.5288563647530482,
+      "delta_bleu1_vs_hybrid": 0.0,
+      "mean_context_bytes": 23708.45,
+      "mean_elapsed_seconds": 0.60579448757926
+    },
+    {
+      "group": "conversation_9",
+      "variant": "hybrid_dedup_refill_budget",
+      "questions": 20,
+      "f1": 0.5525909435392193,
+      "delta_f1_vs_hybrid": -0.05090542120714536,
+      "bleu1": 0.4952200980265209,
+      "delta_bleu1_vs_hybrid": -0.03363626672652731,
+      "mean_context_bytes": 23751.95,
+      "mean_elapsed_seconds": 0.8850581604754553
+    },
+    {
+      "group": "conversation_10",
+      "variant": "hybrid_budget",
+      "questions": 20,
+      "f1": 0.4606782106782107,
+      "delta_f1_vs_hybrid": 0.0,
+      "bleu1": 0.45854509413637956,
+      "delta_bleu1_vs_hybrid": 0.0,
+      "mean_context_bytes": 23744.95,
+      "mean_elapsed_seconds": 0.663693260459695
+    },
+    {
+      "group": "conversation_10",
+      "variant": "hybrid_dedup_refill_budget",
+      "questions": 20,
+      "f1": 0.47121767121767116,
+      "delta_f1_vs_hybrid": 0.010539460539460477,
+      "bleu1": 0.43485798470276593,
+      "delta_bleu1_vs_hybrid": -0.02368710943361363,
+      "mean_context_bytes": 23753.8,
+      "mean_elapsed_seconds": 0.7493106146110222
+    }
+  ],
+  "limitations": [
+    "Exploratory previously inspected questions; one stochastic run per variant.",
+    "Equal maximum context bytes, not equal token counts.",
+    "Scores are read from saved answers; use audit_evaluation.py for independent score recomputation.",
+    "Elapsed time covers successful saved-question execution, not all retries or offline preparation."
+  ]
+}

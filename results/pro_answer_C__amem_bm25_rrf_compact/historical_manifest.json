@@ -1,0 +1,26 @@
+{
+  "fingerprint": "1000b5246c22849a5547b2e361a81c56b4fcd3ce06429091bb2b11cce0f8b2d9",
+  "configuration": {
+    "model": "deepseek-v4-pro",
+    "thinking": "disabled",
+    "prepared_fingerprint": "ec69d8cde01888faa0e36b6ebb71d26d4937f8273a10cac812f9e819d4cbf43e",
+    "variant": "amem_bm25_rrf_compact",
+    "source_sha256": {
+      "run_experiments.py": "81e36e049ca591f5c2d8c6d2e3e75a87c6ed22c4e0c1f6a736901def4925b637",
+      "run_full_history.py": "71a9348c1acfd6bfeaea0c7bf80fec8a6d2531b40089b9735b00d0f18990ee33",
+      "deepseek_adapter.py": "7de72d12fc9b0380d507e03911960c1af3ee29def5ec8bdd206dbf44a7135089",
+      "audit_evaluation.py": "96616858557223dd6f8d0d8aaa5ea100324ca5191ac17b218b882279f5bda894"
+    }
+  },
+  "protocol": {
+    "variant": "amem_bm25_rrf_compact",
+    "answer_model": "deepseek-v4-pro",
+    "thinking": "disabled",
+    "memory_and_keyword_model": "deepseek-flash",
+    "source_plan_sha256": "cfed4d5a5d05952cdbfe4567db4557180a69a51fa621186316e2e50fbe346aa2",
+    "flash_answers_sha256": "f4b786ef26d9d2fece691a773b498f08b4a659ae73166170f3a9215e63c1a4be",
+    "scope": "Answering-only cross-model evaluation on fixed previously evaluated final90. Not end-to-end Pro replication or new unseen test selection.",
+    "preparation_sha256": "70968266860eabd7d5cebd5bbd70c76cfabc9cf28ce9d2e2d43d75a5cbd8d98d"
+  },
+  "questions": 90
+}

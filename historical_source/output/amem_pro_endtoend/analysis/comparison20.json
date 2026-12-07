@@ -1,0 +1,52 @@
+{
+  "pairing_verified": true,
+  "results": [
+    {
+      "method": "pro_full_history",
+      "questions": 20,
+      "f1": 0.6441666666666667,
+      "bleu1": 0.5991116422660703
+    },
+    {
+      "method": "flash_memory_pro_answer/amem_budget",
+      "questions": 20,
+      "f1": 0.526029411764706,
+      "bleu1": 0.4814214110898713
+    },
+    {
+      "method": "pro_end_to_end/amem_budget",
+      "questions": 20,
+      "f1": 0.6452777777777777,
+      "bleu1": 0.5985726324737076
+    },
+    {
+      "method": "flash_memory_pro_answer/amem_bm25_rrf_budget",
+      "questions": 20,
+      "f1": 0.4710086155674391,
+      "bleu1": 0.44558367362244694
+    },
+    {
+      "method": "pro_end_to_end/amem_bm25_rrf_budget",
+      "questions": 20,
+      "f1": 0.4904761904761905,
+      "bleu1": 0.4243287075806962
+    },
+    {
+      "method": "flash_memory_pro_answer/amem_bm25_rrf_compact",
+      "questions": 20,
+      "f1": 0.495375816993464,
+      "bleu1": 0.4606186876280492
+    },
+    {
+      "method": "pro_end_to_end/amem_bm25_rrf_compact",
+      "questions": 20,
+      "f1": 0.6341880341880342,
+      "bleu1": 0.5557722970684387
+    }
+  ],
+  "limitations": [
+    "Post-hoc two-conversation pilot; not broad generalization.",
+    "End-to-end Pro changes memory construction and query generation together; cannot isolate their individual effects.",
+    "Same fixed source histories and C questions; all comparisons restricted to20 matching questions."
+  ]
+}

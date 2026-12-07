@@ -1,0 +1,26 @@
+{
+  "fingerprint": "c76b1ebaf940da6f582a022f976b7c56290da781cb4bd3d6464b55826a68ee05",
+  "configuration": {
+    "model": "deepseek-v4-pro",
+    "thinking": "disabled",
+    "prepared_fingerprint": "03cf6b3314734ceaf9110863a6f82cf4970b17fd02b4687025a128f0f6566d64",
+    "variant": "amem_budget",
+    "source_sha256": {
+      "run_experiments.py": "81e36e049ca591f5c2d8c6d2e3e75a87c6ed22c4e0c1f6a736901def4925b637",
+      "run_full_history.py": "71a9348c1acfd6bfeaea0c7bf80fec8a6d2531b40089b9735b00d0f18990ee33",
+      "deepseek_adapter.py": "7de72d12fc9b0380d507e03911960c1af3ee29def5ec8bdd206dbf44a7135089",
+      "audit_evaluation.py": "96616858557223dd6f8d0d8aaa5ea100324ca5191ac17b218b882279f5bda894"
+    }
+  },
+  "protocol": {
+    "variant": "amem_budget",
+    "answer_model": "deepseek-v4-pro",
+    "thinking": "disabled",
+    "memory_and_keyword_model": "deepseek-flash",
+    "source_plan_sha256": "b4b70bb0e85dc282daa6e93236bb0490aa3a9e97dc5c7f893160b49b82721b8d",
+    "flash_answers_sha256": "decca932572f8a9ec6464f73da1c83d9f40fee155e64af2203ec60f828579915",
+    "scope": "Answering-only cross-model evaluation on fixed previously evaluated final90. Not end-to-end Pro replication or new unseen test selection.",
+    "preparation_sha256": "70968266860eabd7d5cebd5bbd70c76cfabc9cf28ce9d2e2d43d75a5cbd8d98d"
+  },
+  "questions": 90
+}

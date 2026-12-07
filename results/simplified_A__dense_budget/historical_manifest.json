@@ -1,0 +1,52 @@
+{
+  "fingerprint": "15b3578f5b81e6d6c35d0d5dc2b5bd7bfdf825b949e51ba536a9800132e1ba9c",
+  "configuration": {
+    "model": "deepseek-flash",
+    "thinking": "disabled",
+    "prepared_fingerprint": "dacac2fa04321abc2645f587273f1f9caa930c75aa209cbc9df935e2efc31dd3",
+    "variant": "dense_budget",
+    "source_sha256": {
+      "run_experiments.py": "95d00f28d2611007f57b9ad262de7b97adde6fba8856d6c321955cb54deb0d75",
+      "run_full_history.py": "171d5b0626012e9566fc871073a5591496225dda2149524e3b655bcf36734b19",
+      "deepseek_adapter.py": "7de72d12fc9b0380d507e03911960c1af3ee29def5ec8bdd206dbf44a7135089",
+      "audit_evaluation.py": "96616858557223dd6f8d0d8aaa5ea100324ca5191ac17b218b882279f5bda894"
+    }
+  },
+  "protocol": {
+    "protocol": "hybrid_retrieval_v1",
+    "scope": "90 held-out questions within previously seen conversations; not unseen-conversation testing",
+    "selection_sha256": "dda61c937799d24b682cfca4a3d88443182b4108aa481afb08d2818fc86374de",
+    "dataset_sha256": "79fa87e90f04081343b8c8debecb80a9a6842b76a7aa537dc9fdf651ea698ff4",
+    "excluded_pilot_sha256": "7be977ae4ceab106ffcdfe22ef4d37a503c3a30bef63b8104199847e28f40aef",
+    "answers_sha256": "ccc8a917f33fb624535a3a965f0ef90edbeb94d6193c96d20317f13bdd5803a1",
+    "sampling_manifest_sha256": "4489bb2ab17fe3ee15f0c4a7ff4012efb4bcdac83e28d234e32a5d536fff852e",
+    "checkpoints_sha256": {
+      "1": "1b3dea6130c092cbb6a29beefd3cd815585d006a6702d98307246d46a5c19a5a",
+      "2": "70e2bf416f7fa7e8c3550056a18d131863b46ff2af1ef57deae19b1f0764d327",
+      "3": "c4c68712c5041363971a5f34ba47d87424d1c442016d41839adc17d2f7f5b25a",
+      "4": "dece0de7cc080253882eee5b8a84f17fa5d285cbf8576c27358dcf6b97d472b0",
+      "5": "fadc041f7b26e5c13794824d96c70811deb84b3ff0efb48342e168aad5924a09",
+      "6": "afcd7cac3460919d1476b8cea537c6fb9ee23fb98fbcb382f3d8c709d8e2d968",
+      "7": "31fe2998d2008ae7f31e24def4a6b4c3122dad9125c87ae3de46b710cfe485e1",
+      "8": "84a13107677d84b375adbdf01775b89cc3388f2780461e91d0c4d34eb62ad280",
+      "9": "c85ecb92e888fc6003473cc1d154f332c675fcc9194aa99763984da2b14a5792"
+    },
+    "candidate_k": 40,
+    "rrf_c": 60,
+    "context_budget_bytes": 24000,
+    "bm25_k1": 1.2,
+    "bm25_b": 0.75,
+    "bm25_idf": "ln(1+(N-df+0.5)/(df+0.5))",
+    "lexical_tokenizer": "lowercase Unicode word tokens; unique query terms; no stopword removal",
+    "retrieval_text": "Same checkpoint corpus for BM25 and cached dense embeddings; deferred-refresh representations preserved",
+    "query": "Original question; no LLM keyword rewriting",
+    "link_expansion": false,
+    "final_candidate_limit": "k per variant; RRF union up to 2k, then fused top k",
+    "code_sha256": {
+      "prepare_validation.py": "8f1f576e0000e2bda82fd8e75fd458f56c80b48ab1f9a232126a16c49939d4b2",
+      "prepare_variants.py": "b199e3d52ed09d6e9c69a64af091568935e74ab12bb492cbeacb4a306ccb8fcf"
+    },
+    "variant": "dense_budget"
+  },
+  "questions": 90
+}

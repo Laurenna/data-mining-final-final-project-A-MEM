@@ -1,0 +1,80 @@
+{
+  "fingerprint": "109593e7f44bcfbbd8f54612e924f3d96a11f1d96c3645f9893908a774742a48",
+  "configuration": {
+    "model": "deepseek-flash",
+    "thinking": "disabled",
+    "prepared_fingerprint": "f48e95642935ac5febec7bd6e37bc59cef52535f062acfff0ca957f83f85b3d9",
+    "variant": "hybrid_budget",
+    "source_sha256": {
+      "run_experiments.py": "d6c28757e981c2c268dfa153b85c6d603fce759560f33772095894b21b1ec252",
+      "run_full_history.py": "171d5b0626012e9566fc871073a5591496225dda2149524e3b655bcf36734b19",
+      "deepseek_adapter.py": "7de72d12fc9b0380d507e03911960c1af3ee29def5ec8bdd206dbf44a7135089",
+      "audit_evaluation.py": "96616858557223dd6f8d0d8aaa5ea100324ca5191ac17b218b882279f5bda894"
+    }
+  },
+  "protocol": {
+    "scope": "Original exploratory200; no final90 results read",
+    "input_hashes": {
+      "answers": "ccc8a917f33fb624535a3a965f0ef90edbeb94d6193c96d20317f13bdd5803a1",
+      "manifest": "4489bb2ab17fe3ee15f0c4a7ff4012efb4bcdac83e28d234e32a5d536fff852e",
+      "0": {
+        "checkpoint": "e642f93f6297f7e6a4ba62bbaf97766d777b54d19c15c48d0df8888f27441ca5",
+        "log": "cc12656a5a0f4488dd4ddb792d692d5a0259da0b5f6a33e6cbf5887aff700e04"
+      },
+      "1": {
+        "checkpoint": "1b3dea6130c092cbb6a29beefd3cd815585d006a6702d98307246d46a5c19a5a",
+        "log": "d5bd29455a2aeb9adb0110ab7d4007d4fbb9a5064948636f37121a77b48b66be"
+      },
+      "2": {
+        "checkpoint": "70e2bf416f7fa7e8c3550056a18d131863b46ff2af1ef57deae19b1f0764d327",
+        "log": "a8988d91961907c8301cb5e3f669d18b60f92162a369c905b98fc38ff2e498df"
+      },
+      "3": {
+        "checkpoint": "c4c68712c5041363971a5f34ba47d87424d1c442016d41839adc17d2f7f5b25a",
+        "log": "8512831281d0781e41a0a74684e38fd1d9bd7d252cb9ad02577dd3c73e0d0c94"
+      },
+      "4": {
+        "checkpoint": "dece0de7cc080253882eee5b8a84f17fa5d285cbf8576c27358dcf6b97d472b0",
+        "log": "b84843c0594fe1da9a145b9063e9bf2cfd864233e325dc33a48765868f6aa654"
+      },
+      "5": {
+        "checkpoint": "fadc041f7b26e5c13794824d96c70811deb84b3ff0efb48342e168aad5924a09",
+        "log": "e3761b7c3de38561e2850da84f19ff54cfe0e1b975030191f240c14cbde625b8"
+      },
+      "6": {
+        "checkpoint": "afcd7cac3460919d1476b8cea537c6fb9ee23fb98fbcb382f3d8c709d8e2d968",
+        "log": "a66903e29ab5d83ac871d7a68008dd52f98eaf936d6d0cb0e5c4b9e486c001cd"
+      },
+      "7": {
+        "checkpoint": "31fe2998d2008ae7f31e24def4a6b4c3122dad9125c87ae3de46b710cfe485e1",
+        "log": "d2bf756269f4f3c646ebb8adbea1842e3c1af0f2acb4417535e89388954101cf"
+      },
+      "8": {
+        "checkpoint": "84a13107677d84b375adbdf01775b89cc3388f2780461e91d0c4d34eb62ad280",
+        "log": "91de33cc5156bf95c5bb2a8e92284bff68e6b01722a6aa350c02aebc9c6a9344"
+      },
+      "9": {
+        "checkpoint": "c85ecb92e888fc6003473cc1d154f332c675fcc9194aa99763984da2b14a5792",
+        "log": "56acbe0b795191aa060bbe1e4dc5fd5482d8bf4550069dd14e2efea1a6a22dc7"
+      }
+    },
+    "code_sha256": {
+      "prepare_dedup.py": "d9d672f09d0706f1c7b3d114c7ec1f8f2cf67c6c06d642eefd5a2d18acebf130",
+      "prepare_variants.py": "b199e3d52ed09d6e9c69a64af091568935e74ab12bb492cbeacb4a306ccb8fcf",
+      "prepare_hybrid.py": "3c9405d60e85c1ae485208a8e9e180df7a9678e88fa4ba7e6ce036bcf91282bb"
+    },
+    "model": "deepseek-flash",
+    "thinking": "disabled",
+    "retrieval_k": 10,
+    "rrf_c": 60,
+    "bm25_k1": 1.2,
+    "bm25_b": 0.75,
+    "context_budget_bytes": 24000,
+    "query_policy": "Uniquely recovered logged keywords verified by exact reproduction of saved original context",
+    "link_policy": "Original expansion and order, up to k+1 valid neighbors",
+    "treatment": "Deduplicate by memory index, retaining first occurrence, BEFORE whole-note greedy packing. Refill from same candidate list; no new retrieval.",
+    "caveat": "Same byte cap, not fewer input tokens guaranteed; one stochastic answer per variant.",
+    "variant": "hybrid_budget"
+  },
+  "questions": 200
+}

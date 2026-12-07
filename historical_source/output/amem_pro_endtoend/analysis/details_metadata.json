@@ -1,0 +1,17 @@
+{
+  "source_sha256": {
+    "full_history": "b75ba39f9d3fa224f666403f73a0c2760dcf10d08a4fba38bb4db81523bd2edf",
+    "flash_memory/amem_budget": "858d2f78450e1d9b0c6ea0900b6932a3ea47acb31439b6cbd5b16550a8c4cf56",
+    "pro_memory/amem_budget": "5b23bac231956c426eca0e1c8f3068060cc53ab14684beac32c2c840f8638232",
+    "flash_memory/amem_bm25_rrf_budget": "8ede75eaf5fb7ccf3477c1c2ca99f8c6834bd2ad6d47aca23c37af035127d29e",
+    "pro_memory/amem_bm25_rrf_budget": "8e5b039ef10933d39b500603b7bf62fc8ea1f5894b4a67287c8eb2bf6c335908",
+    "flash_memory/amem_bm25_rrf_compact": "d6e9c19468d2d07e13073ea0f9a4956ecc4f1c4498035e24c65ed837e696610f",
+    "pro_memory/amem_bm25_rrf_compact": "d5e5b7fcb27939fba29bb43b1602d5302a6ebfa0f5ca24e23230dda3488f4d81"
+  },
+  "script_sha256": "ade5c6b02b57a99bb810f5a39e234a30eee123cda1d57695021b32d5dd124055",
+  "limitations": [
+    "Two conversations, 20 previously evaluated questions; exploratory only.",
+    "Memory builder and keyword generator change together.",
+    "Single stochastic answer per condition; score changes are not causal proof."
+  ]
+}

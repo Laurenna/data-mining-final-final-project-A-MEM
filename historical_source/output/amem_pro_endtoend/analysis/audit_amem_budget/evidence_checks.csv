@@ -1,0 +1,25 @@
+﻿sample_index,qa_index,evidence_id,source_found,text,literal_text_present
+1,1,D1:3,True,"Sorry about your job Jon, but starting your own business sounds awesome! Unfortunately, I also lost my job at Door Dash this month. What business are you thinking of?",True
+1,28,D15:1,True,"Hey Gina, hope you're doing great! Still working on my biz. Took a short trip last week to Rome to clear my mind a little.",True
+1,38,D19:6,True,"Hah, yeah!) But really having a creative space for dancers is so important. Last Friday at dance class with a group of friends I felt it. Your studio will be a go-to spot for self-expression. Keep up the good work and don't forget your passion for dance.",False
+1,44,D1:26,True,"Yeah, they're the ones performing at the festival! They've been practicing hard and will definitely impress with their grace and skill.",False
+1,49,D3:6,True,Thanks! It took a bit of time but I wanted to make the place look like my own style and make my customers feel cozy. I chose furniture that looks great and is comfy too. The chandelier adds a nice glam feel while matching the style of the store.,True
+1,49,D3:8,True,Thanks! Making my spot comfortable and inviting for my customers is key. I want 'em to feel like they're in a cool oasis. Just creating an experience that'll make 'em wanna come back.,True
+1,56,D6:15,True,"Yeah, totally! It's great we both face the same challenges, it motivates us and it's like having a partner to dance with!",False
+1,56,D6:16,True,"Yep! We're both on different paths, but it's nice to have someone to root for us. We can do it!",False
+1,60,D9:5,True,"Yeah, Gina! It's been tough, but I'm living my true self. Dancing makes me so happy, and now I get to share that with other people. Seeing my students get better at it brings me such joy.",False
+1,94,D8:8,True,"Thanks! I'm passionate about dance and fashion so combining them lets me show my creativity and share my love with others. Plus, I can add dance-inspired items to my store!",False
+1,101,D15:1,True,"Hey Gina, hope you're doing great! Still working on my biz. Took a short trip last week to Rome to clear my mind a little.",False
+1,103,D18:2,True,"Hey Gina, congrats on the clothing store! The dance studio is on tenuous grounds right now, but I'm staying positive. I got a temp job to help cover expenses while I look for investors. It's tough, but I'm sure it'll be worth it.",False
+3,17,D10:1,True,"Hey Nate, how's it going? I took your reccomendation and watched ""The Lord of the Rings"" Trilogy last night! It was awesome!",False
+3,19,D8:4,True,"It really is! On a different note, I found an awesome hiking trail in my hometown yesterday! It was gorgeous. Nature is so inspiring, and it's a great way to reset. Do you know of any good hiking spots?",True
+3,19,D11:3,True,I went hiking and found some more amazing trails in my town. It was such an awesome experience! I think I am an expert hiker now.,True
+3,54,D25:1,True,"Hey Joanna, what's been up since we last chatted? How's it going?",False
+3,76,D18:8,True,"Thanks, Joanna! Your words mean a lot. Since we last spoke, I started teaching people how to make this. Sharing my love for dairy-free desserts has been fun and rewarding.",False
+3,76,D21:4,True,"Hey Joanna, I'm no writer like you, but something pretty awesome happened. Last Monday I got to teach people vegan ice cream recipes on my own cooking show! It was a bit nerve-wracking to put myself out there, but it was a blast. Plus, I picked up a few new recipes!",True
+3,128,D15:3,True,"Thanks, Nate! It was a real roller coaster, but seeing the hard work pay off was amazing. Spider-Man has always been a favorite of mine - I mean, who doesn't love Peter Parker's struggles between being a hero and being a person? But I'm kind of a sucker for any superhero - everyone has their own rad story and powers. Do you have a favorite superhero?",False
+3,148,D18:12,True,"No problem, Joanna! Always happy to share them with you. Sending you the recipe now!",False
+3,213,D8:19,True,"No prob. I made it with coconut milk, vanilla extract, sugar, and a pinch of salt. After chilling it in the fridge, I put it in the ice cream maker and froze it until it was scoopable.",False
+3,230,D19:9,True,I'm taking some time off this weekend to chill with my pets. Anything cool happening with you?,False
+3,234,D21:11,True,"Hey Nate, my favorite dairy-free treat is this amazing chocolate raspberry tart. It has an almond flour crust, chocolate ganache, and fresh raspberries - it's delicious!",True
+3,252,D28:12,True,"Hey Nate, I'm working on a new project - a suspenseful thriller set in a small Midwestern town. It's been a great creative outlet for me. How about you? Do you have any projects you're working on?",False

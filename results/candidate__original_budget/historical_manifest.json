@@ -1,0 +1,40 @@
+{
+  "fingerprint": "7da1a6ee84457c4ce732167145f20fc21996924d0c314a2bb7131316f99096ca",
+  "configuration": {
+    "model": "deepseek-flash",
+    "thinking": "disabled",
+    "prepared_fingerprint": "06e5eb70e41c5db66161727dce25a43792bd0955ce61a9cf832a686e78bb1e91",
+    "variant": "original_budget",
+    "source_sha256": {
+      "run_experiments.py": "52bcd9a80046754c8c5a7e6292e4d66b14b888c99817b35d73dc008418256170",
+      "run_full_history.py": "171d5b0626012e9566fc871073a5591496225dda2149524e3b655bcf36734b19",
+      "deepseek_adapter.py": "7de72d12fc9b0380d507e03911960c1af3ee29def5ec8bdd206dbf44a7135089",
+      "audit_evaluation.py": "96616858557223dd6f8d0d8aaa5ea100324ca5191ac17b218b882279f5bda894"
+    }
+  },
+  "protocol": {
+    "protocol": "frozen_candidates_v1",
+    "answers_sha256": "ccc8a917f33fb624535a3a965f0ef90edbeb94d6193c96d20317f13bdd5803a1",
+    "sampling_manifest_sha256": "4489bb2ab17fe3ee15f0c4a7ff4012efb4bcdac83e28d234e32a5d536fff852e",
+    "checkpoint_sha256": {
+      "0": "e642f93f6297f7e6a4ba62bbaf97766d777b54d19c15c48d0df8888f27441ca5",
+      "1": "1b3dea6130c092cbb6a29beefd3cd815585d006a6702d98307246d46a5c19a5a",
+      "2": "70e2bf416f7fa7e8c3550056a18d131863b46ff2af1ef57deae19b1f0764d327",
+      "3": "c4c68712c5041363971a5f34ba47d87424d1c442016d41839adc17d2f7f5b25a",
+      "4": "dece0de7cc080253882eee5b8a84f17fa5d285cbf8576c27358dcf6b97d472b0",
+      "5": "fadc041f7b26e5c13794824d96c70811deb84b3ff0efb48342e168aad5924a09",
+      "6": "afcd7cac3460919d1476b8cea537c6fb9ee23fb98fbcb382f3d8c709d8e2d968",
+      "7": "31fe2998d2008ae7f31e24def4a6b4c3122dad9125c87ae3de46b710cfe485e1",
+      "8": "84a13107677d84b375adbdf01775b89cc3388f2780461e91d0c4d34eb62ad280",
+      "9": "c85ecb92e888fc6003473cc1d154f332c675fcc9194aa99763984da2b14a5792"
+    },
+    "context_budget_bytes": 24000,
+    "embedding": "all-MiniLM-L6-v2",
+    "ranking_query": "original question",
+    "ranking_embeddings": "unchanged cached checkpoint embeddings",
+    "prepare_script_sha256": "b199e3d52ed09d6e9c69a64af091568935e74ab12bb492cbeacb4a306ccb8fcf",
+    "scope": "Exploratory original 200 QA; no new development or held-out evaluation",
+    "variant": "original_budget"
+  },
+  "questions": 200
+}

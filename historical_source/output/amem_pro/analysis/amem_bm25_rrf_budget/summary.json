@@ -1,0 +1,48 @@
+{
+  "questions": 90,
+  "all_checks_passed": true,
+  "problems": [],
+  "mean_metrics": {
+    "f1": 0.5525558939497558,
+    "bleu1": 0.4996547256397566
+  },
+  "by_category": {
+    "2": {
+      "count": 19,
+      "f1": 0.3825890483785221,
+      "bleu1": 0.2733949553238831
+    },
+    "4": {
+      "count": 29,
+      "f1": 0.5028293330171802,
+      "bleu1": 0.4779517870142804
+    },
+    "5": {
+      "count": 24,
+      "f1": 0.875,
+      "bleu1": 0.875
+    },
+    "1": {
+      "count": 12,
+      "f1": 0.48434343434343435,
+      "bleu1": 0.3197864574291445
+    },
+    "3": {
+      "count": 6,
+      "f1": 0.17777777777777778,
+      "bleu1": 0.17939697397674162
+    }
+  },
+  "inputs": {
+    "answers_sha256": "8ede75eaf5fb7ccf3477c1c2ca99f8c6834bd2ad6d47aca23c37af035127d29e",
+    "dataset_sha256": "79fa87e90f04081343b8c8debecb80a9a6842b76a7aa537dc9fdf651ea698ff4",
+    "script_sha256": "96616858557223dd6f8d0d8aaa5ea100324ca5191ac17b218b882279f5bda894"
+  },
+  "nltk_version": "3.10.4",
+  "limitations": [
+    "Literal evidence matching is not semantic coverage or retrieval recall.",
+    "Metrics are lexical overlap, not human correctness judgments.",
+    "Character count is not token count.",
+    "Saved answer subset may not represent the full benchmark."
+  ]
+}

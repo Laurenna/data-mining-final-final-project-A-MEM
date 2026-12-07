@@ -1,0 +1,174 @@
+{
+  "seed": 20261126,
+  "per_group": 10,
+  "total_questions": 90,
+  "groups": [
+    {
+      "sample_index": 0,
+      "sample_id": "conv-26",
+      "eligible_questions": 0,
+      "selected_question_indices": []
+    },
+    {
+      "sample_index": 1,
+      "sample_id": "conv-30",
+      "eligible_questions": 85,
+      "selected_question_indices": [
+        3,
+        6,
+        18,
+        20,
+        48,
+        51,
+        52,
+        65,
+        74,
+        98
+      ]
+    },
+    {
+      "sample_index": 2,
+      "sample_id": "conv-41",
+      "eligible_questions": 173,
+      "selected_question_indices": [
+        51,
+        53,
+        77,
+        79,
+        109,
+        114,
+        118,
+        125,
+        136,
+        176
+      ]
+    },
+    {
+      "sample_index": 3,
+      "sample_id": "conv-42",
+      "eligible_questions": 240,
+      "selected_question_indices": [
+        40,
+        44,
+        86,
+        121,
+        171,
+        174,
+        186,
+        200,
+        216,
+        226
+      ]
+    },
+    {
+      "sample_index": 4,
+      "sample_id": "conv-43",
+      "eligible_questions": 222,
+      "selected_question_indices": [
+        4,
+        26,
+        30,
+        59,
+        129,
+        146,
+        162,
+        178,
+        213,
+        238
+      ]
+    },
+    {
+      "sample_index": 5,
+      "sample_id": "conv-44",
+      "eligible_questions": 138,
+      "selected_question_indices": [
+        11,
+        18,
+        25,
+        38,
+        44,
+        64,
+        76,
+        137,
+        143,
+        146
+      ]
+    },
+    {
+      "sample_index": 6,
+      "sample_id": "conv-47",
+      "eligible_questions": 170,
+      "selected_question_indices": [
+        31,
+        51,
+        82,
+        93,
+        99,
+        114,
+        123,
+        156,
+        158,
+        187
+      ]
+    },
+    {
+      "sample_index": 7,
+      "sample_id": "conv-48",
+      "eligible_questions": 219,
+      "selected_question_indices": [
+        18,
+        28,
+        57,
+        98,
+        138,
+        142,
+        167,
+        170,
+        182,
+        235
+      ]
+    },
+    {
+      "sample_index": 8,
+      "sample_id": "conv-49",
+      "eligible_questions": 176,
+      "selected_question_indices": [
+        1,
+        15,
+        19,
+        24,
+        34,
+        50,
+        75,
+        105,
+        144,
+        169
+      ]
+    },
+    {
+      "sample_index": 9,
+      "sample_id": "conv-50",
+      "eligible_questions": 184,
+      "selected_question_indices": [
+        0,
+        21,
+        29,
+        44,
+        66,
+        87,
+        124,
+        136,
+        169,
+        171
+      ]
+    }
+  ],
+  "dataset_sha256": "79fa87e90f04081343b8c8debecb80a9a6842b76a7aa537dc9fdf651ea698ff4",
+  "excluded_files_sha256": {
+    "output/deepseek_setup/outputs/sampled20_seed20261110/answers.jsonl": "ccc8a917f33fb624535a3a965f0ef90edbeb94d6193c96d20317f13bdd5803a1",
+    "output/deepseek_setup/outputs/pilot/917e68bafbba7981e077/answers.jsonl": "7be977ae4ceab106ffcdfe22ef4d37a503c3a30bef63b8104199847e28f40aef"
+  },
+  "script_sha256": "9aaa4a17b9db29a676dc16b42b9b4c3be658df3445e4c0c8c416eeac2e2187ec",
+  "scope": "Question-held-out within previously seen conversations; not unseen-conversation generalization.",
+  "status": "Selection only; no retrieval or answering has been run."
+}

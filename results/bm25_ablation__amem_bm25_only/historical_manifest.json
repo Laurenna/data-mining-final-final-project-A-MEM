@@ -1,0 +1,29 @@
+{
+  "fingerprint": "6f86e9abea7c631409b0825b5a6cdaa53ee3f960dacf5216ee944277d1d03eb6",
+  "configuration": {
+    "model": "deepseek-flash",
+    "thinking": "disabled",
+    "prepared_fingerprint": "cbd67edc08b91a35bfaead8ab9fc9b7f298900b4bc49a3f7632e676fb13b5350",
+    "variant": "amem_bm25_only",
+    "source_sha256": {
+      "run_experiments.py": "b168a2297bba33b06c1625c780e9704f0a0c40a35bc24c75dd1e48726510ace0",
+      "run_full_history.py": "171d5b0626012e9566fc871073a5591496225dda2149524e3b655bcf36734b19",
+      "deepseek_adapter.py": "7de72d12fc9b0380d507e03911960c1af3ee29def5ec8bdd206dbf44a7135089",
+      "audit_evaluation.py": "96616858557223dd6f8d0d8aaa5ea100324ca5191ac17b218b882279f5bda894"
+    }
+  },
+  "protocol": {
+    "scope": "Development200; full local A-Mem QA pipeline with BM25-only seed retrieval",
+    "source_plan_sha256": "7b11179830e57e38e730db77e64e46fab762c0ed7aea0de25b98f1df44e35f19",
+    "preparation_sha256": "47957781c7aa1cda1ffa948195974bdb971a4d88be8648b11da4811d31e36f47",
+    "k": 10,
+    "bm25_k1": 1.2,
+    "bm25_b": 0.75,
+    "budget_bytes": 24000,
+    "link_policy": "Original expansion with duplicates; k+1 valid neighbors per seed",
+    "query": "Same recovered keywords as hybrid control",
+    "model": "deepseek-flash",
+    "thinking": "disabled"
+  },
+  "questions": 200
+}

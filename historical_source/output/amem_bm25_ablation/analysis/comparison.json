@@ -1,0 +1,18 @@
+{
+  "questions": 200,
+  "pairing_verified": true,
+  "metrics": {
+    "bm25_only": {
+      "f1": 0.49086748514432055,
+      "bleu1": 0.45085911670125334
+    },
+    "hybrid_rrf": {
+      "f1": 0.5195505690303152,
+      "bleu1": 0.46722053609230374
+    }
+  },
+  "limitations": [
+    "Development200, one stochastic run; historical paired hybrid answers reused.",
+    "No statistical significance claim from mean differences."
+  ]
+}

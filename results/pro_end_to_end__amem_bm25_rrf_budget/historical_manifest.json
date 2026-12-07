@@ -1,0 +1,82 @@
+{
+  "configuration": {
+    "model": "deepseek-v4-pro",
+    "thinking": "disabled",
+    "seed": 42,
+    "retrieval_k": 10,
+    "bm25_k1": 1.2,
+    "bm25_b": 0.75,
+    "rrf_c": 60,
+    "context_budget_bytes": 24000,
+    "temperature": 0.7,
+    "temperature_c5": 0.5,
+    "max_output_tokens": 1500,
+    "query": "One shared original A-Mem keyword-generation request per question, used by both retrieval channels and both variants",
+    "link_expansion": "Original local implementation: seed followed by up to k+1 valid integer neighbors; duplicates retained in both variants",
+    "packing": "Same greedy whole-note byte cap after expansion; skip notes that do not fit",
+    "variants": [
+      "amem_budget",
+      "amem_bm25_rrf_budget",
+      "amem_bm25_rrf_compact"
+    ],
+    "scope": "Post-hoc paired end-to-end Pro check on two randomly selected existing conversations; reuse C questions, not a new unseen test set.",
+    "upstream_sha256": {
+      "test_advanced.py": "e6c7bc249f5f57aba4c62fe3b96dfa95fb77e1540008726f937fc1c136aedcee",
+      "memory_layer.py": "dd8f871da00a57a2218de63ba9792336dd5bf040ec4502beaea22739bd865d3c"
+    },
+    "compact_policy": "Deduplicate the already packed hybrid context by memory ID, preserving first occurrence; do not refill.",
+    "variant": "amem_bm25_rrf_budget"
+  },
+  "fingerprint": "f0ce19b4d23fc5e74672e977ffbfb79a47fa487014942247da861beedcb7879d",
+  "protocol": {
+    "configuration": {
+      "model": "deepseek-v4-pro",
+      "thinking": "disabled",
+      "seed": 42,
+      "retrieval_k": 10,
+      "bm25_k1": 1.2,
+      "bm25_b": 0.75,
+      "rrf_c": 60,
+      "context_budget_bytes": 24000,
+      "temperature": 0.7,
+      "temperature_c5": 0.5,
+      "max_output_tokens": 1500,
+      "query": "One shared original A-Mem keyword-generation request per question, used by both retrieval channels and both variants",
+      "link_expansion": "Original local implementation: seed followed by up to k+1 valid integer neighbors; duplicates retained in both variants",
+      "packing": "Same greedy whole-note byte cap after expansion; skip notes that do not fit",
+      "variants": [
+        "amem_budget",
+        "amem_bm25_rrf_budget",
+        "amem_bm25_rrf_compact"
+      ],
+      "scope": "Post-hoc paired end-to-end Pro check on two randomly selected existing conversations; reuse C questions, not a new unseen test set.",
+      "upstream_sha256": {
+        "test_advanced.py": "e6c7bc249f5f57aba4c62fe3b96dfa95fb77e1540008726f937fc1c136aedcee",
+        "memory_layer.py": "dd8f871da00a57a2218de63ba9792336dd5bf040ec4502beaea22739bd865d3c"
+      },
+      "compact_policy": "Deduplicate the already packed hybrid context by memory ID, preserving first occurrence; do not refill."
+    },
+    "selection_sha256": "b1546122cb42a98537fff432dc0a78eb502ca0d009f432916b46cd5328648c76",
+    "checkpoint_sha256": {
+      "1": "c51fe78c33f4d9187ca882a487acc274b8d788ad06e42898d7619496a6bc2814",
+      "3": "699d0bb4548744df66b6048f40d1cfe21d609d2a8fc120458fbcf3a97d5f3881"
+    },
+    "code_sha256": {
+      "compare_subset.py": "f60e3d7e9ec81ece9b4e79f5b61a9abe7d5174467f839d6fb5703d818791f5a7",
+      "test_advanced.py": "e6c7bc249f5f57aba4c62fe3b96dfa95fb77e1540008726f937fc1c136aedcee",
+      "prepare_variants.py": "b199e3d52ed09d6e9c69a64af091568935e74ab12bb492cbeacb4a306ccb8fcf",
+      "prompts.py": "90eb80c101c8e4fe4aa3b97b9618409c3b3e1ddd46231cdd721c582182a07f43",
+      "run_full_history.py": "71a9348c1acfd6bfeaea0c7bf80fec8a6d2531b40089b9735b00d0f18990ee33",
+      "build_memories.py": "fa8b4dd8b0c01a9fbe370f9343a8d34c8e45bbb4f76015e1a64f3d86e3b9dbfd",
+      "run_pipeline.py": "24c35f4bccade8968c0c8707504bf48c1ae14c128e783b3d94022148209aff54",
+      "audit_evaluation.py": "96616858557223dd6f8d0d8aaa5ea100324ca5191ac17b218b882279f5bda894",
+      "utils.py": "2f4303ff0775b67f2c328fa5df88af36172596b064ea2f661924730a355fcd3c",
+      "run_locomo_pilot.py": "417bf1634b4c3b9622c4b8be133e0b5791b2719d8ad3d23fefc1f7667bb6fb1b",
+      "memory_layer.py": "dd8f871da00a57a2218de63ba9792336dd5bf040ec4502beaea22739bd865d3c",
+      "load_dataset.py": "576c4118d0a1cde68ee948e3102f3583eb13788b380ffa8b2d1c5241a88b32f0",
+      "deepseek_adapter.py": "7de72d12fc9b0380d507e03911960c1af3ee29def5ec8bdd206dbf44a7135089",
+      "prepare_hybrid.py": "3c9405d60e85c1ae485208a8e9e180df7a9678e88fa4ba7e6ce036bcf91282bb"
+    }
+  },
+  "questions": 20
+}

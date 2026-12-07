@@ -1,0 +1,202 @@
+{
+  "input_hashes": {
+    "flash/amem_budget": "decca932572f8a9ec6464f73da1c83d9f40fee155e64af2203ec60f828579915",
+    "checkpoint_1": "1b3dea6130c092cbb6a29beefd3cd815585d006a6702d98307246d46a5c19a5a",
+    "checkpoint_2": "70e2bf416f7fa7e8c3550056a18d131863b46ff2af1ef57deae19b1f0764d327",
+    "checkpoint_3": "c4c68712c5041363971a5f34ba47d87424d1c442016d41839adc17d2f7f5b25a",
+    "checkpoint_4": "dece0de7cc080253882eee5b8a84f17fa5d285cbf8576c27358dcf6b97d472b0",
+    "checkpoint_5": "fadc041f7b26e5c13794824d96c70811deb84b3ff0efb48342e168aad5924a09",
+    "checkpoint_6": "afcd7cac3460919d1476b8cea537c6fb9ee23fb98fbcb382f3d8c709d8e2d968",
+    "checkpoint_7": "31fe2998d2008ae7f31e24def4a6b4c3122dad9125c87ae3de46b710cfe485e1",
+    "checkpoint_8": "84a13107677d84b375adbdf01775b89cc3388f2780461e91d0c4d34eb62ad280",
+    "checkpoint_9": "c85ecb92e888fc6003473cc1d154f332c675fcc9194aa99763984da2b14a5792",
+    "flash/amem_bm25_rrf_budget": "b614e31e371a6e36aa994918afda196eb60de79d31a67c7adbf4954932fdcfd3",
+    "flash/amem_bm25_rrf_compact": "f4b786ef26d9d2fece691a773b498f08b4a659ae73166170f3a9215e63c1a4be",
+    "pro/amem_budget": "858d2f78450e1d9b0c6ea0900b6932a3ea47acb31439b6cbd5b16550a8c4cf56",
+    "pro/amem_bm25_rrf_budget": "8ede75eaf5fb7ccf3477c1c2ca99f8c6834bd2ad6d47aca23c37af035127d29e",
+    "pro/amem_bm25_rrf_compact": "d6e9c19468d2d07e13073ea0f9a4956ecc4f1c4498035e24c65ed837e696610f"
+  },
+  "dataset_sha256": "79fa87e90f04081343b8c8debecb80a9a6842b76a7aa537dc9fdf651ea698ff4",
+  "script_sha256": "af1c6334ef997287dcc0534fa7627dec7f7916d0e556b8cdc191d94ddb7f75e6",
+  "evidence": {
+    "amem_budget": {
+      "eligible_questions": 66,
+      "excluded_category5": 24,
+      "excluded_other_missing_or_invalid_evidence": 0,
+      "mean_question_evidence_recall": 0.41388888888888886,
+      "all_evidence_covered_fraction": 0.3181818181818182
+    },
+    "amem_bm25_rrf_budget": {
+      "eligible_questions": 66,
+      "excluded_category5": 24,
+      "excluded_other_missing_or_invalid_evidence": 0,
+      "mean_question_evidence_recall": 0.5553030303030303,
+      "all_evidence_covered_fraction": 0.4696969696969697
+    },
+    "amem_bm25_rrf_compact": {
+      "eligible_questions": 66,
+      "excluded_category5": 24,
+      "excluded_other_missing_or_invalid_evidence": 0,
+      "mean_question_evidence_recall": 0.5553030303030303,
+      "all_evidence_covered_fraction": 0.4696969696969697
+    }
+  },
+  "paired_cluster_bootstrap": {
+    "flash": {
+      "amem_bm25_rrf_budget minus amem_budget": {
+        "f1": {
+          "mean_delta": 0.08528374334353156,
+          "percentile_95_ci": [
+            0.007137448153027869,
+            0.17824338191828967
+          ],
+          "conversation_count": 9,
+          "replicates": 20000,
+          "positive_conversations": 7,
+          "negative_conversations": 2
+        },
+        "bleu1": {
+          "mean_delta": 0.0773487787057539,
+          "percentile_95_ci": [
+            -0.00045437053925849035,
+            0.16799180905564315
+          ],
+          "conversation_count": 9,
+          "replicates": 20000,
+          "positive_conversations": 6,
+          "negative_conversations": 3
+        }
+      },
+      "amem_bm25_rrf_compact minus amem_bm25_rrf_budget": {
+        "f1": {
+          "mean_delta": 0.03286918274256184,
+          "percentile_95_ci": [
+            -0.005010131843465177,
+            0.06758828917995575
+          ],
+          "conversation_count": 9,
+          "replicates": 20000,
+          "positive_conversations": 7,
+          "negative_conversations": 2
+        },
+        "bleu1": {
+          "mean_delta": 0.03024487238985147,
+          "percentile_95_ci": [
+            -0.005495397441198552,
+            0.06508605237593895
+          ],
+          "conversation_count": 9,
+          "replicates": 20000,
+          "positive_conversations": 7,
+          "negative_conversations": 2
+        }
+      },
+      "amem_bm25_rrf_compact minus amem_budget": {
+        "f1": {
+          "mean_delta": 0.11815292608609339,
+          "percentile_95_ci": [
+            0.06496632509520628,
+            0.18017994137677248
+          ],
+          "conversation_count": 9,
+          "replicates": 20000,
+          "positive_conversations": 8,
+          "negative_conversations": 1
+        },
+        "bleu1": {
+          "mean_delta": 0.10759365109560538,
+          "percentile_95_ci": [
+            0.05808198630961039,
+            0.16935693959889064
+          ],
+          "conversation_count": 9,
+          "replicates": 20000,
+          "positive_conversations": 9,
+          "negative_conversations": 0
+        }
+      }
+    },
+    "pro": {
+      "amem_bm25_rrf_budget minus amem_budget": {
+        "f1": {
+          "mean_delta": 0.10907796557057713,
+          "percentile_95_ci": [
+            0.010937210945096702,
+            0.21280117709430013
+          ],
+          "conversation_count": 9,
+          "replicates": 20000,
+          "positive_conversations": 5,
+          "negative_conversations": 4
+        },
+        "bleu1": {
+          "mean_delta": 0.1176125042668361,
+          "percentile_95_ci": [
+            0.028829045682306837,
+            0.21407522305924004
+          ],
+          "conversation_count": 9,
+          "replicates": 20000,
+          "positive_conversations": 5,
+          "negative_conversations": 4
+        }
+      },
+      "amem_bm25_rrf_compact minus amem_bm25_rrf_budget": {
+        "f1": {
+          "mean_delta": -0.01372470440391201,
+          "percentile_95_ci": [
+            -0.0663258887169575,
+            0.03664856194525957
+          ],
+          "conversation_count": 9,
+          "replicates": 20000,
+          "positive_conversations": 5,
+          "negative_conversations": 4
+        },
+        "bleu1": {
+          "mean_delta": -0.013021265511533509,
+          "percentile_95_ci": [
+            -0.05911072862011984,
+            0.03327759372836425
+          ],
+          "conversation_count": 9,
+          "replicates": 20000,
+          "positive_conversations": 5,
+          "negative_conversations": 4
+        }
+      },
+      "amem_bm25_rrf_compact minus amem_budget": {
+        "f1": {
+          "mean_delta": 0.0953532611666651,
+          "percentile_95_ci": [
+            0.02128278080612962,
+            0.18185104250571774
+          ],
+          "conversation_count": 9,
+          "replicates": 20000,
+          "positive_conversations": 7,
+          "negative_conversations": 2
+        },
+        "bleu1": {
+          "mean_delta": 0.10459123875530259,
+          "percentile_95_ci": [
+            0.038141761822616464,
+            0.1807624208449533
+          ],
+          "conversation_count": 9,
+          "replicates": 20000,
+          "positive_conversations": 8,
+          "negative_conversations": 1
+        }
+      }
+    }
+  },
+  "limitations": [
+    "Only 9 conversation clusters; percentile intervals are approximate and may be unstable.",
+    "Paired resampling preserves questions within each conversation; one model generation per arm, no estimate of repeated-generation variability.",
+    "Intervals are descriptive and unadjusted for multiple comparisons; no definitive significance claims.",
+    "Evidence coverage measures inclusion of annotated source turns, not sufficient reasoning or semantic coverage in evolved notes.",
+    "Unknown or missing evidence annotations excluded and counted; category5 excluded.",
+    "Pro shares the same contexts so evidence results apply to both models."
+  ]
+}

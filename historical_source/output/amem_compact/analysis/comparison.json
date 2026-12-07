@@ -1,0 +1,21 @@
+{
+  "baseline": {
+    "f1": 0.5195505690303152,
+    "bleu1": 0.46722053609230374,
+    "reported_prompt_tokens_including_retries": 1105412,
+    "response_count": 200,
+    "mean_context_bytes": 23742.865
+  },
+  "compact": {
+    "f1": 0.541909370041723,
+    "bleu1": 0.48847843607210145,
+    "reported_prompt_tokens_including_retries": 936125,
+    "response_count": 200,
+    "mean_context_bytes": 20063.98
+  },
+  "caveats": [
+    "Development200; single stochastic run. Historical matched control reused.",
+    "Token totals include retries; no monetary savings claim without provider billing and cache accounting.",
+    "No statistical equivalence claim from similar scores."
+  ]
+}

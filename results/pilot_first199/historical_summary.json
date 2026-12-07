@@ -1,0 +1,26 @@
+{
+  "pilot_only": true,
+  "fingerprint": "917e68bafbba7981e0777718b63b526fba40b118700e11afc81df702f2b209c4",
+  "status": "completed",
+  "completed_questions": 199,
+  "mean_metrics": {
+    "f1": 0.45904667013216693,
+    "bleu1": 0.4134939382619374
+  },
+  "usage": {
+    "attempts": 1336,
+    "successful_calls": 1336,
+    "prompt_tokens": 4711558,
+    "completion_tokens": 670570,
+    "token_usage_missing": 0,
+    "unknown_outcome_attempts": 0,
+    "errors": 1,
+    "attempts_by_phase": {
+      "memory_build": 938,
+      "qa": 398
+    },
+    "max_calls": 1450,
+    "max_output_tokens": 1500,
+    "billing_note": "Token usage from returned responses only; failed/interrupted requests may still incur charges. Check provider billing."
+  }
+}

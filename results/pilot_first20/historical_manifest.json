@@ -1,0 +1,46 @@
+{
+  "pilot_only": true,
+  "dataset": "/Users/linwanqing/Desktop/data mining/final project/locomo10.json",
+  "fingerprint": "917e68bafbba7981e0777718b63b526fba40b118700e11afc81df702f2b209c4",
+  "configuration": {
+    "model": "deepseek-flash",
+    "endpoint": "https://api.deepseek.com",
+    "api_format": "json_object_with_schema_in_system_prompt_and_local_validation",
+    "thinking": "disabled",
+    "max_output_tokens": 1500,
+    "sample_index": 0,
+    "sample_id": "conv-26",
+    "sample_sha256": "5f4f1228ca69ec949b86585d6f15340d9373c98b551e40ee5e0b76285deaf5bf",
+    "source_sha256": {
+      "memory_layer.py": "dd8f871da00a57a2218de63ba9792336dd5bf040ec4502beaea22739bd865d3c",
+      "test_advanced.py": "e6c7bc249f5f57aba4c62fe3b96dfa95fb77e1540008726f937fc1c136aedcee",
+      "load_dataset.py": "576c4118d0a1cde68ee948e3102f3583eb13788b380ffa8b2d1c5241a88b32f0",
+      "utils.py": "2f4303ff0775b67f2c328fa5df88af36172596b064ea2f661924730a355fcd3c",
+      "deepseek_adapter.py": "missing",
+      "run_pilot.py": "missing"
+    },
+    "embedding": "all-MiniLM-L6-v2",
+    "retrieve_k": 10,
+    "temperature": 0.7,
+    "temperature_c5": 0.5,
+    "seed": 42,
+    "refresh_index": false,
+    "legacy_c5_reference": false,
+    "metrics": [
+      "upstream_set_token_f1",
+      "upstream_bleu1"
+    ]
+  },
+  "complete_history_turns": 419,
+  "sessions": 19,
+  "questions_requested": 199,
+  "questions_selected": 199,
+  "available_questions": 199,
+  "estimated_calls_without_cache": 1236,
+  "max_calls_cumulative": 1450,
+  "run_directory": "/Users/linwanqing/.codex/.chatgpt-projects/g-p-6acd99e926cc8191a4c7eced3025d18d/output/deepseek_setup/outputs/pilot/917e68bafbba7981e077",
+  "transport_execution": {
+    "adapter_sha256": "cc5f461618f9b3979e880c41a7e231490c2e35e7150a40eebf53d126e6fedaaa",
+    "output_policy": "Initial configured limit; retry length-truncated responses by doubling up to 6000 tokens, within cumulative call cap. Original checkpoint identity preserved."
+  }
+}

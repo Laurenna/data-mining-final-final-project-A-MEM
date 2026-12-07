@@ -1,0 +1,129 @@
+﻿sample_index,qa_index,evidence_id,source_found,text,literal_text_present
+1,1,D1:3,True,"Sorry about your job Jon, but starting your own business sounds awesome! Unfortunately, I also lost my job at Door Dash this month. What business are you thinking of?",True
+1,28,D15:1,True,"Hey Gina, hope you're doing great! Still working on my biz. Took a short trip last week to Rome to clear my mind a little.",True
+1,38,D19:6,True,"Hah, yeah!) But really having a creative space for dancers is so important. Last Friday at dance class with a group of friends I felt it. Your studio will be a go-to spot for self-expression. Keep up the good work and don't forget your passion for dance.",True
+1,44,D1:26,True,"Yeah, they're the ones performing at the festival! They've been practicing hard and will definitely impress with their grace and skill.",True
+1,49,D3:6,True,Thanks! It took a bit of time but I wanted to make the place look like my own style and make my customers feel cozy. I chose furniture that looks great and is comfy too. The chandelier adds a nice glam feel while matching the style of the store.,True
+1,49,D3:8,True,Thanks! Making my spot comfortable and inviting for my customers is key. I want 'em to feel like they're in a cool oasis. Just creating an experience that'll make 'em wanna come back.,True
+1,56,D6:15,True,"Yeah, totally! It's great we both face the same challenges, it motivates us and it's like having a partner to dance with!",True
+1,56,D6:16,True,"Yep! We're both on different paths, but it's nice to have someone to root for us. We can do it!",True
+1,60,D9:5,True,"Yeah, Gina! It's been tough, but I'm living my true self. Dancing makes me so happy, and now I get to share that with other people. Seeing my students get better at it brings me such joy.",True
+1,94,D8:8,True,"Thanks! I'm passionate about dance and fashion so combining them lets me show my creativity and share my love with others. Plus, I can add dance-inspired items to my store!",True
+1,101,D15:1,True,"Hey Gina, hope you're doing great! Still working on my biz. Took a short trip last week to Rome to clear my mind a little.",True
+1,103,D18:2,True,"Hey Gina, congrats on the clothing store! The dance studio is on tenuous grounds right now, but I'm staying positive. I got a temp job to help cover expenses while I look for investors. It's tough, but I'm sure it'll be worth it.",True
+2,22,D12:9,True,My colleagues and I went to a convention together last month. We're all passionate about using tech for good in our community. It was great to connect with like-minded folks and swap ideas. It's inspiring to see people united in their goal.,True
+2,23,D2:25,True,"I can picture you all laughing and having a blast making your own pizzas - a great way to bond! I made some peach cobbler recently, it was great.",True
+2,23,D13:18,True,"Thanks, John! It had lots of great things like salads, sandwiches, and homemade desserts. My favorite is the amazing banana split sundae - I enjoy it after a day of volunteering. It's a little moment of joy in life - balance is key!",True
+2,39,D21:3,True,"Hey John! They were great, their smiles warmed my heart. But something not so great happened yesterday...",True
+2,60,D30:1,True,Hey John! Long time no talk! Guess what - I got a puppy two weeks ago! Her name's Coco and she's adorable.,True
+2,60,D31:4,True,Her name is Shadow! She's full of energy and always puts a smile on my face. She's been a great addition to my life. They get along great.,True
+2,91,D12:9,True,My colleagues and I went to a convention together last month. We're all passionate about using tech for good in our community. It was great to connect with like-minded folks and swap ideas. It's inspiring to see people united in their goal.,True
+2,138,D28:8,True,"Hey John, I'm here for you! Staying positive makes a big difference, even in tough times. Yesterday, I took up some community work with my friends from church. It was super rewarding!",True
+2,145,D30:6,True,"Thanks, Maria! Max and I had a blast on our camping trip last summer. We hiked, swam, and made great memories. It was a really peaceful and awesome experience.",True
+2,150,D31:19,True,"Thanks, Maria! We love being outdoors - going for hikes, hanging out at the park, having picnics - plus playing board games and having movie nights at home. ",True
+2,180,D24:3,True,"I heard some cool stories from an elderly veteran named Samuel. It was inspiring and heartbreaking, but seeing their resilience really filled me with hope. It reminded me why I wanted to join the military.",True
+2,191,D31:4,True,Her name is Shadow! She's full of energy and always puts a smile on my face. She's been a great addition to my life. They get along great.,True
+3,17,D10:1,True,"Hey Nate, how's it going? I took your reccomendation and watched ""The Lord of the Rings"" Trilogy last night! It was awesome!",True
+3,19,D8:4,True,"It really is! On a different note, I found an awesome hiking trail in my hometown yesterday! It was gorgeous. Nature is so inspiring, and it's a great way to reset. Do you know of any good hiking spots?",True
+3,19,D11:3,True,I went hiking and found some more amazing trails in my town. It was such an awesome experience! I think I am an expert hiker now.,True
+3,54,D25:1,True,"Hey Joanna, what's been up since we last chatted? How's it going?",True
+3,76,D18:8,True,"Thanks, Joanna! Your words mean a lot. Since we last spoke, I started teaching people how to make this. Sharing my love for dairy-free desserts has been fun and rewarding.",True
+3,76,D21:4,True,"Hey Joanna, I'm no writer like you, but something pretty awesome happened. Last Monday I got to teach people vegan ice cream recipes on my own cooking show! It was a bit nerve-wracking to put myself out there, but it was a blast. Plus, I picked up a few new recipes!",True
+3,128,D15:3,True,"Thanks, Nate! It was a real roller coaster, but seeing the hard work pay off was amazing. Spider-Man has always been a favorite of mine - I mean, who doesn't love Peter Parker's struggles between being a hero and being a person? But I'm kind of a sucker for any superhero - everyone has their own rad story and powers. Do you have a favorite superhero?",True
+3,148,D18:12,True,"No problem, Joanna! Always happy to share them with you. Sending you the recipe now!",True
+3,213,D8:19,True,"No prob. I made it with coconut milk, vanilla extract, sugar, and a pinch of salt. After chilling it in the fridge, I put it in the ice cream maker and froze it until it was scoopable.",True
+3,230,D19:9,True,I'm taking some time off this weekend to chill with my pets. Anything cool happening with you?,True
+3,234,D21:11,True,"Hey Nate, my favorite dairy-free treat is this amazing chocolate raspberry tart. It has an almond flour crust, chocolate ganache, and fresh raspberries - it's delicious!",True
+3,252,D28:12,True,"Hey Nate, I'm working on a new project - a suspenseful thriller set in a small Midwestern town. It's been a great creative outlet for me. How about you? Do you have any projects you're working on?",True
+4,24,D6:1,True,"Hey Tim, sorry I missed you. Been a crazy few days. Took a trip to a new place - it's been amazing. Love the energy there.",True
+4,24,D6:3,True,"I was in Chicago, it was awesome! It had so much energy and the locals were really friendly. It's great to experience other cultures and connect with new folks.",True
+4,24,D7:1,True,Hey Tim! We had a wild few days since we talked. I met back up with my teammates on the 15th after my trip and it was amazing! Everyone missed me. The atmosphere was electric and I felt so welcome being back with them. I'm so lucky to be a part of this team!,True
+4,32,D10:9,True,"Thanks! Excited to try this. Love experimenting with spices. By the way, have you been to Universal Studios? Planning a trip there next month.",True
+4,64,D27:2,True,"Hey Tim! Cool to hear about your globetrotting group! Must be great connecting with other traveling buffs. By the way, have you been to Italy? I had a blast there last month.",True
+4,65,D8:16,True,"Yeah, ""Harry Potter and the Philosopher's Stone"" is special to me. It was the first movie from the series and brings back some great memories. Watching it with my family was amazing. It was so magical!",True
+4,65,D8:18,True,"It was really a dream come true! Watching that movie with my family was awesome, we'd all get comfy with snacks and a blanket and be totally absorbed. Such a special memory!",True
+4,65,D26:28,True,"Yeah, I have! Watching them and seeing how they compare to the books is awesome. It's amazing to watch the story come alive. Have you seen all of them?",True
+4,65,D26:32,True,"I'm a huge fan of this genre! Epic adventures and magical worlds are my thing. Here's a pic of my favorite, Lord of the Rings!",True
+4,65,D27:21,True,"Definitely Star Wars! It's my favorite and never gets old. What about you, do you have any favorite fantasy films?",True
+4,138,D19:6,True,"Last season, I had a major challenge when I hurt my ankle. It required some time off and physical therapy. It was frustrating because I couldn't play or help the team. I stayed focused on my recovery and worked hard to strengthen my body. It was a tough mental and physical challenge, but it made me realize the importance of patience and perseverance. I'm grateful that I was able to overcome it.",True
+4,152,D23:3,True,"Thanks! It's a bummer about your English lit class, but you did your best. By the way, I had a career-high in assists last Friday in our big game against our rival. Yay!",True
+4,172,D28:1,True,"Hey John, long time no talk. On Friday, I got great news - I'm finally in the study abroad program I applied for! Next month, I'm off to Ireland for a semester.",True
+4,191,D6:17,True,I'm teaming up with a local organization that helps disadvantaged kids with sports and school. I'm hoping to use my platform to have a positive impact on the community and inspire others as well.,True
+4,197,D8:24,True,"During Thanksgiving, we usually watch a few movies. We love ""Home Alone"" - it always brings lots of laughs!",True
+4,201,D10:8,True,I added some sage for a nice flavor. Enjoy!,True
+5,8,D2:8,True,"That's great to hear! I'm considering getting a dog too, but it can be challenging finding a dog-friendly place in the city. Do you have any tips on finding such a place?",True
+5,14,D3:7,True,"I hear ya. Can’t do that here unfortunately, city living makes it hard. Really miss that connection and companionship.",True
+5,14,D9:20,True,"Haven't gone through the photos yet. Maybe soon! It was lovely being out in the open, hearing the bird songs and smelling the trees. Lately, I've been really missing that connection with nature and the peace it brings. I'm definitely looking forward to exploring more!",True
+5,53,D2:18,True,"That pic is so cute! It would be fun to hang out with a dog, cuddling away. Got me thinking of my old hiking pics and how much I miss exploring nature trails with my family's dog. Ah, the peaceful moments out in nature!",True
+5,53,D3:1,True,"Hey Audrey! What's up? Missed chatting with ya! Check it out, my girl & I tried out that new cafe scene in the city last weekend! Super fun but kinda sad not being out in nature - that's when I feel like I'm really thriving. Oh man, I miss the peacefulness of being out on a hike.",True
+5,53,D5:7,True,"I'm looking for a place near a park or woods, so I can stay close to nature and give the dog a large open space to run around",True
+5,53,D8:27,True,"Agreed! It's great for refreshing the mind and giving a different outlook. Whenever I'm in need of a reset, I turn to nature.",True
+5,62,D2:18,True,"That pic is so cute! It would be fun to hang out with a dog, cuddling away. Got me thinking of my old hiking pics and how much I miss exploring nature trails with my family's dog. Ah, the peaceful moments out in nature!",True
+5,121,D28:10,True,"Thanks! We're gonna take Scout, Toby, and Buddy to a nearby park. It's not big, but we can all have fun and get some fresh air!",True
+5,132,D9:5,True,"Yep, I set up a doggy play area in the backyard with agility stuff and toys - they're loving it!",True
+5,136,D13:6,True,"Well the oldest one is the most relaxed, like a wise old sage. The second one is always ready for a game. The third one can be naughty but loves a good cuddle. And the youngest one is full of life and always up for an adventure. They all have their own individual personalities and I adore them.",True
+5,149,D23:14,True,"My dogs go crazy for Fetch and Frisbee, and they love to run around and meet other pups. They could keep running for hours!",True
+5,150,D23:2,True,Hey! Sounds like you've been busy! I made some goodies recently to thank my neighbors for their pup-friendly homes. It was a nice way to bring some joy around here. Any plans for the weekend?,True
+5,153,D23:24,True,Yeah you're so right about needing nature time. Life's been crazy lately so it's been a while since I took my furry friends out for a walk. But those moments with them in nature are just so chill and happy! They're definitely the best companions for exploring the great outdoors.,True
+6,8,D1:12,True,"It would be cool! For example, we could write some kind of application for dogs. By the way, my dogs.",True
+6,8,D1:14,True,Max and Daisy. Will be actually cool to build an app for dog walking and pet care. The goal is to connect pet owners with reliable dog walkers and provide helpful information on pet care.,True
+6,8,D5:1,True,Hey John! Long time no chat - I adopted a pup from a shelter in Stamford last week and my days have been so much happier with him in the fam. I named it Ned. Any progress on your gaming goals?,True
+6,19,D9:16,True,"My pets, computer games, travel and pizza are all that bring me happiness in life.",True
+6,34,D16:9,True,"I also love to read, especially while snuggled under the covers on a cold winter day. But now it’s summer and I want something more exciting! By the way, I bought air tickets to Toronto, and I’m leaving the day after tomorrow evening.",True
+6,34,D17:22,True,"Everything went great! In addition, I even managed to get out to another country. The city of Nuuk, if you know. I stayed there quite a bit, but at least I had one more country to add to my bucket list!",True
+6,35,D17:22,True,"Everything went great! In addition, I even managed to get out to another country. The city of Nuuk, if you know. I stayed there quite a bit, but at least I had one more country to add to my bucket list!",True
+6,64,D17:1,True,Hi James! I just started playing chess to get better at strategy. I'm loving it! Have you ever tried it out?,True
+6,64,D30:2,True,"Hey James! Wow, what an adventure! Lately, I've been busy with something. Guess what? I had a great accomplishment this Tuesday! It was awesome.",True
+6,64,D30:4,True,I won the regional chess tournament. It was intense but I came out on top!,True
+6,65,D31:1,True,Hey John! Guess what? Me and my family are currently on the road trip! We`ve already visited my friends Josh and Mark and had such a great time!,True
+6,80,D6:6,True,"Thanks, I'm glad you can feel the atmosphere. I got the idea from a walk with my dogs two weeks ago. We were walking around our neighborhood, and a stranger was walking towards us. I had never seen her nearby before. Her eyes and appearance amazed me so much, it seemed to me that I fell in love at first sight. It’s a pity that I didn’t approach her to get to know her, but at least I remembered her appearance and embodied it in the game.",True
+6,131,D24:15,True,Playing drums when I was younger was a fun way to let off steam. Here's a photo of an old drum set I used to play on.,True
+6,167,D18:16,True,"Don't worry. This was just a routine examination. Also, the puppy was vaccinated to prevent him from catching the seasonal canine disease.",True
+6,172,D23:15,True,"At only $10 per class, it's very cheap! Also, I made meringue there and they taught us how to make the dough.",True
+7,14,D2:17,True,"Yeah, Jolene. She'd sit there every night with a book and a smile, reading was one of her hobbies. It was one of her favorite places in the house. ",True
+7,14,D2:19,True,Travel was also her great passion!,True
+7,14,D12:3,True,"My mom was interested in art. She believed art could give out strong emotions and uniquely connect us. When I go to an art show, it's like we're still experiencing it together even though she's gone. It's hard but comforting.",True
+7,14,D29:7,True,"Thanks, Jolene! It was really special. My mom had a big passion for cooking. She would make amazing meals for us, each one full of love and warmth. I can still remember the smell of her special dish, it would fill the house and bring us all together.",True
+7,90,D4:21,True,"Thanks Deborah! I'm really into this book called ""Sapiens"" - it's a fascinating look at human history and how technology has affected us. It's giving me a lot to think about!",True
+7,90,D4:23,True,"Two weeks ago I read ""Avalanche"" by Neal Stephenson in one sitting! ",True
+7,118,D8:2,True,One of my favorite dishes is lasagna! Comfort food can be a great pick-me-up. I've got a lot going on with my studies and exams.,True
+7,119,D8:16,True,Exams and deadlines got me feeling overwhelmed. Just look at my to-do list! It seems never-ending... Trying my best but it's been challenging.,True
+7,124,D10:20,True,"Definitely! I've been gathering information, watching videos, and I even got a beginners' guide to surfing. Just need to find the right time and place to get a lesson.",True
+7,127,D11:9,True,I love listening to Nils Frahm and Olafur Arnalds during my practice. Their music is so calming and puts me in a different headspace. Do you have any recommendations for other similar artists or tracks I should check out?,True
+7,141,D15:27,True,"Exercise and nature are really important to me, so I make sure to take them out for a run in the park every morning and evening.",True
+7,204,D7:18,True,"In the morning, I meditate, do yoga, and teach classes. And yesterday I went for a morning jog for the first time in a nearby park. I will now incorporate this into my daily routine. And in the evenings, I spend time with loved ones.",True
+7,210,D12:6,True,"Even though my snakes can't chat or understand what I'm going through, our time together is valuable and teaches me to take time and be in tune with myself. Similarly, playing video games with my partner after a long day is a great way for me to relax.",True
+7,232,D27:1,True,"Hey Deb! So sorry for the late reply, been super busy. Last weekend my partner and I traveled to a meditation retreat for a few weeks in Phuket. Amazing experience! Nature, reflection and a break from engineering studies were awesome - it helped me find inner peace.",True
+8,2,D1:2,True,"Hey Sam! Good to see you! Yeah, I just got back from a trip with my family in my new Prius.",True
+8,2,D1:4,True,"My old prius broke down, decided to get it repaired and sell it. Glad you asked, we went to Rockies, check it out.",True
+8,2,D2:1,True,"Hey Sam, good to hear from you! Since we last talked, lots has been happening! Last weekend, I took my family on a road trip to Jasper. It was amazing! We drove through the Icefields Parkway and the glaciers and lakes were gorgeous. I got a shot of a glacier, check it out!",True
+8,22,D5:1,True,"Hey Sam, how's it going? Last week I went on a trip to Canada and something unreal happened - I met this awesome Canadian woman and it was like something out of a movie. She's incredible and being with her makes me feel alive.",True
+8,39,D2:6,True,"Thanks, Evan. Appreciate the offer, but had a check-up with my doctor a few days ago and, yikes, the weight wasn't great. It was pretty eye-opening.",True
+8,39,D7:2,True,"Hey Evan, sorry to hear about what happened. I can imagine how hard it must have been for you. Things haven't been easy for me either. Had a tough week and a doc's appointment, so it was kinda like a wake-up call to take better care of myself. On a bright side, I'm taking a cooking class to learn how to make healthier meals.",True
+8,43,D2:6,True,"Thanks, Evan. Appreciate the offer, but had a check-up with my doctor a few days ago and, yikes, the weight wasn't great. It was pretty eye-opening.",True
+8,43,D7:2,True,"Hey Evan, sorry to hear about what happened. I can imagine how hard it must have been for you. Things haven't been easy for me either. Had a tough week and a doc's appointment, so it was kinda like a wake-up call to take better care of myself. On a bright side, I'm taking a cooking class to learn how to make healthier meals.",True
+8,43,D12:1,True,"Hey Evan, hope you're doing okay. I wanted to chat about something that's been bothering me lately... I went for a check-up Monday and my doc said my weight's a serious health risk - if I don't make changes soon, it can get worse. I know I made jokes about it, but it's really hitting me. Been having a hard time.",True
+8,52,D10:12,True,"Sounds great, Evan! Can you help me pick out the stuff? Let's plan a painting session soon. I'm really excited!",True
+8,52,D10:13,True,"Yeah, Sam - let's do it! Let's get everything ready and paint next Saturday. Can't wait!",True
+8,52,D10:14,True,"Sounds good, Evan! Can't wait to paint with you next Saturday. It'll be a fun and creative activity.",True
+8,68,D18:6,True,"Exactly, it's all about finding the silver lining. Speaking of new things, I attended a Weight Watchers meeting yesterday. Learned some great tips.",True
+8,79,D23:23,True,Thanks Sam! We're off to Canada next month for our honeymoon. So excited to create some awesome memories. Looking forward to exploring the beautiful snowy landscapes there.,True
+8,136,D20:9,True,"Yeah, I understand it can be challenging. But remember, it's important to believe in yourself and take it one day at a time, Sam. Your worth is not defined by your weight.",True
+8,145,D22:12,True,"Exactly! They’re packed with nutrients and really easy to make. You also need to try these cookies, they are awesome! I’ll send you the recipes.",True
+8,192,D24:17,True,"I got it from a nearby restaurant. As for low-impact exercises, swimming, yoga, and walking are good options.",True
+9,5,D4:5,True,Thanks! Appreciate the support. My dream was to open a shop and it's a step towards my other dream of working on classic cars. I love their design and engineering.,True
+9,5,D4:5,True,Thanks! Appreciate the support. My dream was to open a shop and it's a step towards my other dream of working on classic cars. I love their design and engineering.,True
+9,5,D5:5,True,"Thanks Calvin! Appreciate the support. I'm gonna keep learning more about auto engineering, maybe even build a custom car from scratch someday - that's the dream! For now, just gonna keep working on this project and assisting customers.",True
+9,19,D3:1,True,Hey Dave! Long time no see. I just went to an awesome music thingy in Tokyo - so cool!,True
+9,19,D12:7,True,"Aww, that's cool, Dave. Reminiscing is always fun! That pic you shared takes me back to my trip to the Ferrari dealership. I saw a lot of amazing cars, but as for me, my car is the best and  I'm pretty proud of this. Sure, it's just material, but it reminds me of my hard work and dedication. It really inspires me. Take a look at this beauty!",True
+9,19,D24:19,True,"Yeah definitely! Shibuya Crossing is like Tokyo's Times Square, and I was excited to explore Shinjuku. Plus, there's amazing food there, can't wait to try it again! Look at the photo of Shibuya Crossing at night, that's amazing!",True
+9,51,D24:5,True,"It all started August last year when we met at a festival and he said he wanted to collaborate. We clicked right away and the chemistry on stage was incredible. I'm so lucky! Check the photo, of how we perfectly look together on stage!",True
+9,51,D15:2,True,"Hey Dave! Great to hear from you, card night sounds like a blast! Always love having fun with friends. Guess what? I scored a deal to continue collaboration with Frank Ocean! This is a dream come true for me, I've been working hard and it's finally paying off. No words can describe how happy I am.",True
+9,62,D14:1,True,"Hey Cal, how's it going? Something cool happened since last we talked - I got to go to a car workshop in San Francisco! So cool to dive into the world of car restoration and see all the different techniques. People were really passionate and dedicated - truly inspiring!",True
+9,62,D17:1,True,"Hey Calvin! Been a while, what's up? I'm tied up with car stuff lately, yesterday I came back from San Francsico with some great insights and knowledge on car modification that I want to share with you! Changing things around, and giving an old car a new life - so satisfying!",True
+9,110,D18:11,True,"Thanks, Dave! I'll definitely take you up on that offer. It would be fun to check out your garage and maybe even get some ideas for future projects. I'll let you know when I'm in Boston. Keep pursuing your passions and keep those cars rolling. You rock!",True
+9,127,D24:19,True,"Yeah definitely! Shibuya Crossing is like Tokyo's Times Square, and I was excited to explore Shinjuku. Plus, there's amazing food there, can't wait to try it again! Look at the photo of Shibuya Crossing at night, that's amazing!",True
+9,131,D25:10,True,"Yeah, for sure! Recently, I've been really inspired by some of the struggles that people go through. It's made me dig deeper into my music to try to capture those feelings.",True
+9,150,D29:1,True,"Hey Dave, I invited my old high school buddy to see me perform in Boston! It was insane. It got me thinking about how far I've come and reminded me how important relationships are in this biz. Felt so good!",True
+9,156,D30:15,True,"Thanks, Calvin! I found this serene spot in a nearby park and took this pic.",True
+9,176,D16:20,True,"I got it customized with a shiny finish because it gives it a unique look. Plus, it goes with my style.",True

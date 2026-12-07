@@ -1,0 +1,28 @@
+{
+  "fingerprint": "f51c879a09fec48e2635fe0098c8e426bcb8bb160ec880d698b366833be0b4d5",
+  "configuration": {
+    "model": "deepseek-flash",
+    "thinking": "disabled",
+    "prepared_fingerprint": "07c72e2a59bb6a3203f0579cb0b2bccebfcf92b39394164143f7d3d52acb8c2f",
+    "variant": "diversity_budget",
+    "source_sha256": {
+      "run_experiments.py": "4cd03282c289cb084df096fd7268ecc4c72c772a518154c00bf13ef9ac2be39d",
+      "run_full_history.py": "171d5b0626012e9566fc871073a5591496225dda2149524e3b655bcf36734b19",
+      "deepseek_adapter.py": "7de72d12fc9b0380d507e03911960c1af3ee29def5ec8bdd206dbf44a7135089",
+      "audit_evaluation.py": "96616858557223dd6f8d0d8aaa5ea100324ca5191ac17b218b882279f5bda894"
+    }
+  },
+  "protocol": {
+    "scope": "Exploratory200 only",
+    "source_plan_sha256": "7b11179830e57e38e730db77e64e46fab762c0ed7aea0de25b98f1df44e35f19",
+    "preparation_sha256": "e352531d2dea59ef0a2a2dd4b11de6b8f309a7b915be9e53c6989ea291ef4eac",
+    "variant": "diversity_budget",
+    "budget_bytes": 24000,
+    "relevance": "(cosine(shared keyword query, cached note embedding)+1)/2",
+    "redundancy": "3-word shingle Jaccard of raw note content, only when timestamp, numeric and capitalized-token signatures match",
+    "lambda": 0.8,
+    "policy": "Soft penalty only. No near-duplicate deletion. Same unique expanded A-Mem candidate pool in both arms.",
+    "caveat": "Heuristic guards cannot guarantee preservation of semantic distinctions; shared budget differs from prior compact arm."
+  },
+  "questions": 200
+}

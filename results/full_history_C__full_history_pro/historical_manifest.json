@@ -1,0 +1,26 @@
+{
+  "fingerprint": "4fbf255914488600fa5f3040842a98cea938160276fe4f13fb13b0eef38df87d",
+  "configuration": {
+    "model": "deepseek-v4-pro",
+    "thinking": "disabled",
+    "prepared_fingerprint": "0ffb2aad997f963f5b208895a12d5fbfd5190cba3d88b26b89eb7734cb14b76b",
+    "variant": "full_history_pro",
+    "source_sha256": {
+      "run_experiments.py": "98b48dd1e5d0b8d6f4bc01b6e1cf59bda18bb2ddc8c5b5017d1ded2ea719cb81",
+      "run_full_history.py": "71a9348c1acfd6bfeaea0c7bf80fec8a6d2531b40089b9735b00d0f18990ee33",
+      "deepseek_adapter.py": "7de72d12fc9b0380d507e03911960c1af3ee29def5ec8bdd206dbf44a7135089",
+      "audit_evaluation.py": "96616858557223dd6f8d0d8aaa5ea100324ca5191ac17b218b882279f5bda894"
+    }
+  },
+  "protocol": {
+    "answer_model": "deepseek-v4-pro",
+    "thinking": "disabled",
+    "scope": "Post-hoc full-history control on previously evaluated final90, fixed inputs and no tuning.",
+    "dataset_sha256": "79fa87e90f04081343b8c8debecb80a9a6842b76a7aa537dc9fdf651ea698ff4",
+    "source_plan_sha256": "b4b70bb0e85dc282daa6e93236bb0490aa3a9e97dc5c7f893160b49b82721b8d",
+    "selection_sha256": "4e664395a004b335afeef6c82980d7549ffe2a4f45e99ac97fb1b0b800be55d7",
+    "preparation_sha256": "bfe0408d207d223819f176833f959c371e4cf5fba86119c4ec64d7f05f8404ff",
+    "policy": "All original turns with dates, speakers and image captions; no memory, retrieval, summaries or truncation. Only replace the context in the saved A-Mem prompt."
+  },
+  "questions": 90
+}

@@ -1,0 +1,25 @@
+{
+  "model": "deepseek-flash",
+  "thinking": "disabled",
+  "seed": 42,
+  "retrieval_k": 10,
+  "bm25_k1": 1.2,
+  "bm25_b": 0.75,
+  "rrf_c": 60,
+  "context_budget_bytes": 24000,
+  "temperature": 0.7,
+  "temperature_c5": 0.5,
+  "max_output_tokens": 1500,
+  "query": "One shared original A-Mem keyword-generation request per question, used by both retrieval channels and both variants",
+  "link_expansion": "Original local implementation: seed followed by up to k+1 valid integer neighbors; duplicates retained in both variants",
+  "packing": "Same greedy whole-note byte cap after expansion; skip notes that do not fit",
+  "variants": [
+    "amem_budget",
+    "amem_bm25_rrf_budget"
+  ],
+  "scope": "Frozen after exploratory 200 and development90 results, before final90 answering; unseen questions in seen conversations",
+  "upstream_sha256": {
+    "test_advanced.py": "e6c7bc249f5f57aba4c62fe3b96dfa95fb77e1540008726f937fc1c136aedcee",
+    "memory_layer.py": "dd8f871da00a57a2218de63ba9792336dd5bf040ec4502beaea22739bd865d3c"
+  }
+}

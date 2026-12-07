@@ -1,0 +1,7 @@
+before,after,better,worse,tied,delta_f1
+flash_memory/amem_budget,pro_memory/amem_budget,4,3,13,0.1192483660130719
+flash_memory/amem_bm25_rrf_budget,pro_memory/amem_bm25_rrf_budget,8,5,7,0.019467574908751374
+flash_memory/amem_bm25_rrf_compact,pro_memory/amem_bm25_rrf_compact,7,3,10,0.13881221719457013
+pro_memory/amem_budget,pro_memory/amem_bm25_rrf_budget,3,4,13,-0.1548015873015873
+pro_memory/amem_bm25_rrf_budget,pro_memory/amem_bm25_rrf_compact,6,2,12,0.1437118437118437
+full_history,pro_memory/amem_budget,4,3,13,0.0011111111111111072
